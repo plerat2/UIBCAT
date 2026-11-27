@@ -1,0 +1,29 @@
+<style>
+  .interior-page{min-height:100vh;padding:28px 24px 44px;font-family:'Nunito Sans',sans-serif;color:#10245f}
+  .interior-shell{width:100%;margin:0 auto;padding:34px;background:rgba(255,255,255,.97);border:1px solid rgba(255,255,255,.78);border-radius:26px;box-shadow:0 20px 48px rgba(2,18,70,.24)}
+  .interior-shell--md{max-width:896px}.interior-shell--lg{max-width:1152px}
+  .interior-header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:26px}
+  .interior-title,.interior-shell h3,.interior-shell h4,.interior-shell strong,.interior-shell button{font-family:'Montserrat',sans-serif}
+  .interior-title{margin:0;color:#10245f;font-size:clamp(2rem,4vw,2.7rem);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+  .interior-subtitle{margin:.5rem 0 0;color:#5c6785;font-size:1.08rem;line-height:1.5}
+  .interior-home{flex:0 0 auto;padding:.78rem 1.15rem;border:1px solid #cbd6f3;border-radius:14px;background:#fff;color:#1237ad;font-family:'Montserrat',sans-serif;font-weight:700;text-decoration:none;box-shadow:0 8px 20px rgba(18,55,173,.10);transition:.18s ease}
+  .interior-home:hover{transform:translateY(-2px);border-color:#ff3f55;color:#d82740}.interior-home:focus-visible,.interior-shell button:focus-visible,.interior-shell a:focus-visible,.interior-shell input:focus-visible,.interior-shell select:focus-visible{outline:4px solid #ffd45a;outline-offset:3px}
+  .ui-panel{background:#f6f8ff;border:1px solid #dfe6f8;border-radius:20px;padding:24px;color:#10245f}
+  .ui-subpanel{background:#fff;border:1px solid #e1e7f5;border-radius:16px;padding:20px;color:#10245f}
+  .ui-muted{color:#5c6785!important}.ui-heading{color:#10245f;font-weight:700}
+  .ui-primary{background:#1237ad!important;color:#fff!important;border:1px solid #1237ad!important;box-shadow:0 10px 24px rgba(18,55,173,.22);transition:.18s ease}
+  .ui-primary:hover{background:#0d2b91!important;transform:translateY(-2px)}.ui-primary:disabled{opacity:.48;cursor:not-allowed;transform:none;box-shadow:none}
+  input[type='radio'],input[type='checkbox']{accent-color:#1237ad;width:1.05rem;height:1.05rem}
+  select{background:#fff!important;color:#10245f!important;border:1px solid #cbd6f3!important}
+  @media(max-width:700px){.interior-page{padding:16px 13px 32px}.interior-shell{padding:22px 17px;border-radius:21px}.interior-header{align-items:center}.interior-home{padding:.68rem .9rem}.ui-panel{padding:18px}}
+  @media(prefers-reduced-motion:reduce){.interior-home,.ui-primary{transition:none}.interior-home:hover,.ui-primary:hover{transform:none}}
+</style>
+<style>
+  .conv-legend{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-top:1rem}.legend-pill{display:inline-flex;gap:.5rem;align-items:center;padding:.5rem .85rem;border-radius:999px;border:1px solid #dfe6f8;background:#f6f8ff;color:#344263;font-size:.92rem;font-weight:700}.legend-dot{width:13px;height:13px;border-radius:50%;box-shadow:0 0 0 2px #fff,0 0 0 3px #d5ddf0}.dot-default{background:#1237ad}.dot-done{background:#e28a00}.dot-assolit{background:#078a9f}
+  #years>*{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:18px;padding:1.05rem 1.1rem;min-height:72px;color:#10245f;font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.1rem;text-decoration:none;cursor:pointer;background:#fff;border:2px solid #dfe6f8;box-shadow:0 10px 24px rgba(18,55,173,.10);transition:.18s ease;overflow:hidden}
+  #years>*::after{content:'';position:absolute;top:-44px;right:-44px;width:110px;height:110px;border-radius:50%;background:rgba(255,63,85,.08)}#years>*:hover{transform:translateY(-4px);border-color:#ff7f91;box-shadow:0 16px 30px rgba(18,55,173,.16)}
+  #years>*[data-status='fet'],#years>*.done{border-color:#e28a00;box-shadow:0 0 0 3px rgba(226,138,0,.14),0 10px 24px rgba(18,55,173,.10)}#years>*[data-status='assolit'],#years>*.assolit{border-color:#078a9f;box-shadow:0 0 0 3px rgba(7,138,159,.14),0 10px 24px rgba(18,55,173,.10)}
+  #years>*[data-status='fet']::before,#years>*.done::before,#years>*[data-status='assolit']::before,#years>*.assolit::before{content:'✓';position:absolute;top:8px;right:9px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;background:#10245f;z-index:1}
+</style>
+<div class="interior-page flex items-center justify-center"><div class="interior-shell interior-shell--md"><div class="interior-header"><div><h2 class="interior-title">Convocatòries</h2><p class="interior-subtitle">Selecciona un any per fer la prova completa (correcció al final).</p></div><a class="interior-home" href="#/home">← Inici</a></div>
+<div class="conv-legend"><span class="legend-pill"><span class="legend-dot dot-default"></span> Pendent</span><span class="legend-pill"><span class="legend-dot dot-done"></span> Fet</span><span class="legend-pill"><span class="legend-dot dot-assolit"></span> Assolit (≥60%)</span></div><div id="years" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 mt-6"></div></div></div>

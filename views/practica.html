@@ -1,0 +1,49 @@
+<style>
+  .interior-page{min-height:100vh;padding:28px 24px 44px;font-family:'Nunito Sans',sans-serif;color:#10245f}
+  .interior-shell{width:100%;margin:0 auto;padding:34px;background:#fff;border:0;border-top:6px solid #ff3f55;border-radius:4px;box-shadow:0 20px 48px rgba(2,18,70,.30)}
+  .interior-shell--md{max-width:896px}.interior-shell--lg{max-width:1152px}
+  .interior-header{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:26px}
+  .interior-title,.interior-shell h3,.interior-shell h4,.interior-shell strong,.interior-shell button{font-family:'Montserrat',sans-serif}
+  .interior-title{margin:0;color:#10245f;font-size:clamp(2rem,4vw,2.7rem);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+  .interior-subtitle{margin:.5rem 0 0;color:#5c6785;font-size:1.08rem;line-height:1.5}
+  .interior-home{flex:0 0 auto;padding:.78rem 1.15rem;border:1px solid #1237ad;border-radius:2px;background:#fff;color:#1237ad;font-family:'Montserrat',sans-serif;font-weight:600;text-decoration:none;transition:.18s ease}
+  .interior-home:hover{transform:translateY(-2px);background:#ff3f55;border-color:#ff3f55;color:#fff}.interior-home:focus-visible,.interior-shell button:focus-visible,.interior-shell a:focus-visible,.interior-shell input:focus-visible,.interior-shell select:focus-visible{outline:4px solid #ffd45a;outline-offset:3px}
+  .ui-panel{background:#f6f8ff;border:1px solid #dfe6f8;border-radius:4px;padding:24px;color:#10245f}
+  .ui-subpanel{background:#fff;border:1px solid #e1e7f5;border-radius:4px;padding:20px;color:#10245f}
+  #cats label{border-radius:4px}
+  .ui-muted{color:#5c6785!important}.ui-heading{color:#10245f;font-weight:700}
+  .ui-primary{background:#1237ad!important;color:#fff!important;border:1px solid #1237ad!important;border-radius:4px!important;box-shadow:0 10px 24px rgba(18,55,173,.22);transition:.18s ease}
+  .ui-primary:hover{background:#ff3f55!important;border-color:#ff3f55!important;transform:translateY(-2px)}.ui-primary:disabled{opacity:.48;cursor:not-allowed;transform:none;box-shadow:none}
+  input[type='radio'],input[type='checkbox']{accent-color:#1237ad;width:1.05rem;height:1.05rem}
+  select{background:#fff!important;color:#10245f!important;border:1px solid #cbd6f3!important}
+  @media(max-width:700px){.interior-page{padding:16px 13px 32px}.interior-shell{padding:22px 17px;border-radius:21px}.interior-header{align-items:center}.interior-home{padding:.68rem .9rem}.ui-panel{padding:18px}}
+  @media(prefers-reduced-motion:reduce){.interior-home,.ui-primary{transition:none}.interior-home:hover,.ui-primary:hover{transform:none}}
+</style>
+<div class="interior-page flex items-center justify-center">
+  <div class="interior-shell interior-shell--md">
+    <div class="interior-header">
+      <div><h2 class="interior-title">Pràctica</h2><p class="interior-subtitle">Tria el banc de preguntes o genera un simulacre 2027.</p></div>
+      <a class="interior-home" href="#/home">← Inici</a>
+    </div>
+    <style>
+      #practiceModes .practice-mode{min-height:148px;border:2px solid #dfe6f8!important;border-radius:4px!important;background:#fff!important;color:#10245f!important;box-shadow:0 10px 24px rgba(18,55,173,.08);transition:.18s ease}
+      #practiceModes .practice-mode:hover{transform:translateY(-3px);border-color:#ff9aaa!important;box-shadow:0 15px 28px rgba(18,55,173,.13)}
+      #practiceModes .practice-mode strong{color:#10245f}#practiceModes .practice-mode span{color:#5c6785!important}
+      #practiceModes .practice-mode.border-blue-300,#practiceModes .practice-mode[data-selected='true']{border-color:#ff3f55!important;background:#fff5f6!important;box-shadow:0 0 0 3px rgba(255,63,85,.12),0 14px 28px rgba(18,55,173,.12)}
+      #simulacreInfo{background:#f6f8ff!important;border:1px solid #dfe6f8!important;border-left:6px solid #ff3f55!important;border-radius:4px!important;color:#10245f!important}
+      #warn{color:#b4233b!important;font-weight:700}
+    </style>
+    <div id="practiceModes" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-7">
+      <button type="button" data-mode="classic" class="practice-mode rounded-2xl p-5 text-left bg-white/10 hover:bg-white/20 border-2 border-transparent"><strong class="block text-xl mb-2">Recull clàssic</strong><span>Banc anterior de pràctica per categories.</span></button>
+      <button type="button" data-mode="2027" class="practice-mode rounded-2xl p-5 text-left bg-blue-600/70 hover:bg-blue-600 border-2 border-blue-300"><strong class="block text-xl mb-2">Preparació 2027</strong><span>Corpus revisat basat en el temari de Castellnou.</span></button>
+      <button type="button" data-mode="simulacre2027" class="practice-mode rounded-2xl p-5 text-left bg-emerald-600/70 hover:bg-emerald-600 border-2 border-transparent"><strong class="block text-xl mb-2">Simulacre 2027</strong><span>34 preguntes amb distribució fixa.</span></button>
+    </div>
+    <div id="customPractice" class="ui-panel"><p class="ui-heading text-xl mb-4">Categoria(es)</p><div id="cats" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-5"><div class="ui-subpanel"><p class="ui-heading text-xl mb-3">Selecció</p><label class="flex items-center gap-3 text-lg"><input id="mixCats" type="checkbox" checked><span>Barreja les categories marcades</span></label></div>
+      <div class="ui-subpanel"><p class="ui-heading text-xl mb-3">Nombre de preguntes</p><div class="flex gap-5 text-lg flex-wrap"><label><input type="radio" name="n" value="10"> 10</label><label><input type="radio" name="n" value="20"> 20</label><label><input type="radio" name="n" value="30" checked> 30</label></div></div></div>
+    </div>
+    <div id="simulacreInfo" class="hidden rounded-2xl p-6 text-lg"><p class="ui-heading text-xl mb-3">Distribució del simulacre</p><p>5 Fonètica · 6 Ortografia · 5 Morfologia · 4 Sintaxi · 4 Lèxic · 3 Marc social, cultural i històric · 2 Literatura · 2 Dialectologia · 3 Sociolingüística.</p></div>
+    <button type="button" id="startPractice" class="ui-primary mt-8 w-full py-4 text-xl rounded-2xl font-bold">Comença la pràctica 2027</button>
+    <p id="warn" class="mt-4 text-lg hidden">No hi ha prou preguntes amb aquesta selecció.</p>
+  </div>
+</div>

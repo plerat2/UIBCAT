@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login · Català UIB</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
+  
+  <style>
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: url('./img/background.png') no-repeat center center fixed;
+      background-size: cover;
+      font-size: 18px; /* base slightly larger */
+    }
+    .font-heading { font-family: 'Quicksand', sans-serif; }
+    .glass-card {
+      background: rgba(30, 41, 59, 0.47);
+      backdrop-filter: blur(14px);
+      border-radius: 22px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+  </style>
+
+</head>
+<body class="min-h-screen flex items-center justify-center px-6">
+  <div class="glass-card p-10 max-w-md w-full text-center text-white">
+    <h1 class="text-4xl font-heading font-bold mb-2 drop-shadow-lg">Català UIB</h1>
+    <p class="text-base mb-8 tracking-wide text-gray-200">Inicia sessió per continuar</p>
+
+    <form id="login-form" class="space-y-5">
+      
+      <div class="text-left">
+        <label class="text-base font-semibold">Correu electrònic</label>
+        <input type="email" id="email" required class="w-full mt-1 px-4 py-4 text-lg rounded-xl bg-gray-800 bg-opacity-50 border border-gray-600 focus:border-white" placeholder="exemple@correu.com" />
+      </div>
+      <div class="text-left">
+        <label class="text-base font-semibold">Contrasenya</label>
+        <input type="password" id="password" required class="w-full mt-1 px-4 py-4 text-lg rounded-xl bg-gray-800 bg-opacity-50 border border-gray-600 focus:border-white" placeholder="••••••••" />
+      </div>
+      
+      <button type="submit" class="w-full py-4 text-xl rounded-xl font-bold bg-blue-600 hover:bg-blue-500 transition">Inicia sessió</button>
+    </form>
+
+    <p id="login-error" class="text-red-200 text-base mt-4 hidden">No s'ha pogut continuar.</p>
+
+    <p class="text-gray-200 text-base mt-8">Encara no tens compte? <a href="registre.html" class="underline hover:text-white">Registra't</a></p>
+  </div>
+
+  <script type="module" src="./js/auth_login.js"></script>
+</body>
+</html>

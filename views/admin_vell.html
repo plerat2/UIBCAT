@@ -1,0 +1,68 @@
+<div class="min-h-screen flex items-center justify-center px-6">
+  <div class="glass-card max-w-7xl w-full p-10 text-white">
+    <div class="flex items-center justify-between mb-6 flex-wrap gap-4">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-heading font-bold">Panell professorat (CEPA)</h2>
+        <p class="text-gray-200 text-lg">Diagnòstic per categories i exportació (Pràctica vs Convocatòries UIB).</p>
+      </div>
+      <a class="px-5 py-3 text-lg rounded-lg bg-white/20 hover:bg-white/30" href="#/home">← Inici</a>
+    </div>
+
+    <!-- Controls globals -->
+    <div class="bg-white/10 rounded-2xl p-6 mb-6">
+      <div class="flex flex-wrap items-center gap-6">
+        <div class="text-lg font-semibold">Mode:</div>
+        <label class="flex items-center gap-2 text-lg"><input type="radio" name="admMode" value="practica" checked> Pràctica</label>
+        <label class="flex items-center gap-2 text-lg"><input type="radio" name="admMode" value="convocatoria"> Convocatòries UIB</label>
+
+        <div id="yearWrap" class="flex items-center gap-3 hidden">
+          <label class="text-lg">Any:</label>
+          <select id="admYear" class="px-4 py-2 text-lg rounded-xl bg-slate-900/60 border border-white/20"></select>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <label class="text-lg">Període:</label>
+          <select id="admRange" class="px-4 py-2 text-lg rounded-xl bg-slate-900/60 border border-white/20">
+            <option value="all">Tot</option>
+            <option value="7">Darrers 7 dies</option>
+            <option value="30">Darrers 30 dies</option>
+          </select>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <label class="text-lg">Cerca:</label>
+          <input id="admSearch" type="text" class="px-4 py-2 text-lg rounded-xl bg-slate-900/60 border border-white/20" placeholder="email…" />
+        </div>
+
+        <button id="btnReload" class="px-6 py-3 text-lg rounded-xl bg-white/15 hover:bg-white/25 font-bold">Recarrega</button>
+      </div>
+
+      <div class="mt-4 flex flex-wrap gap-4">
+        <button id="btnExportStudentCat" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-3 text-lg rounded-xl font-bold">Export CSV · Alumne × Categoria</button>
+        <button id="btnExportGroupCat" class="bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 text-lg rounded-xl font-bold">Export CSV · Grup × Categoria</button>
+        <button id="btnExportErrors" class="bg-amber-600 hover:bg-amber-500 text-white px-6 py-3 text-lg rounded-xl font-bold">Export CSV · Errades (detall)</button>
+        <div id="admStatus" class="text-gray-200 text-lg"></div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Llista alumnes -->
+      <div class="bg-white/10 rounded-2xl p-6">
+        <h3 class="text-2xl font-bold mb-3">Alumnes</h3>
+        <div id="students" class="space-y-2">Carregant…</div>
+      </div>
+
+      <!-- Resum grup -->
+      <div class="bg-white/10 rounded-2xl p-6 lg:col-span-2">
+        <h3 class="text-2xl font-bold mb-3">Resum del grup (per categories)</h3>
+        <div id="groupSummary" class="space-y-3">Carregant…</div>
+
+        <div class="mt-6">
+          <h4 class="text-xl font-bold mb-3">Detall de l'alumne seleccionat</h4>
+          <div id="studentDetail" class="bg-white/5 rounded-xl p-5">Selecciona un alumne.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>

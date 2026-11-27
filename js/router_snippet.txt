@@ -1,0 +1,55 @@
+MODIFICACIÓ A js/router.js (bloc #/estadistica)
+
+Assegura't que tens imports:
+  import { loadRecentAttempts, setupEstadistica } from './stats.js';
+  import { prepararPractica } from './practica.js';
+
+I dins:
+  if(h === '#/estadistica') { ... }
+
+Posa aquest contingut:
+
+  if(h === '#/estadistica'){
+    await loadView('estadistica');
+    const attempts = await loadRecentAttempts(user.uid, 25);
+
+    // Dibuixa estadística + filtres + secció UIB
+    const ctx = setupEstadistica(attempts);
+
+    // Botó: practicar categoria recomanada (10/20/30) segons filtre actiu
+    const btn = document.getElementById('btnPracticeRec');
+    const lbl = document.getElementById('recLabel');
+
+    function getN(){
+      const sel = document.querySelector('input[name="recN"]:checked');
+      return sel ? Number(sel.value) : 10;
+    }
+
+    async function refreshButton(){
+      const rec = ctx.getCurrentRecommendation();
+      if(rec.weak){
+        btn.disabled = false;
+        lbl.textContent = `Recomanació actual: ${rec.weak}`;
+        btn.onclick = async () => {
+          const n = getN();
+          const questions = await prepararPractica({
+            cats: [rec.weak],
+            n,
+            mixYears: true,
+            yearSelected: 2026
+          });
+          sessionStorage.setItem('practiceQuestions', JSON.stringify(questions));
+          location.hash = '#/practica/run';
+        };
+      } else {
+        btn.disabled = true;
+        lbl.textContent = '';
+      }
+    }
+
+    // Quan canvies de filtre, setupEstadistica ja redibuixa; nosaltres actualitzam el botó
+    document.querySelectorAll('input[name="modeStats"]').forEach(r => r.addEventListener('change', refreshButton));
+    await refreshButton();
+
+    return;
+  }

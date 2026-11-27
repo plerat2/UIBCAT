@@ -1,0 +1,20 @@
+AFEGIR/ACTUALITZAR A js/router.js (ruta #/admin)
+
+Assegura't que tens:
+  import { isAdmin } from './auth_common.js';
+
+I substitueix la ruta #/admin per:
+
+  if(h === '#/admin'){
+    if(!isAdmin(user.email)){
+      alert('Accés només per al professor/admin');
+      location.hash = '#/home';
+      return;
+    }
+    await loadView('admin');
+    const m = await import('./admin.js');
+    await m.initAdmin(user);
+    return;
+  }
+
+NOTA: router.js és dins /js, per això l'import és './admin.js'.

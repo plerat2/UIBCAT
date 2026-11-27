@@ -1,0 +1,83 @@
+<style>
+  .home-uib{font-family:'Nunito Sans',sans-serif;min-height:100vh;padding:24px;color:#fff;overflow:visible;position:relative;isolation:isolate}
+  .home-uib__inner{max-width:1000px;margin:0 auto}
+  .home-uib__top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}
+  .home-uib__top>div{flex:1;text-align:center;padding-left:62px}
+  .home-uib__welcome{margin:0;font:400 clamp(20px,3vw,30px)/1.1 'Montserrat',sans-serif}
+  .home-uib__tag{margin:8px 0 0;font:500 clamp(10px,1.5vw,14px)/1.3 'Montserrat',sans-serif;letter-spacing:.24em;text-transform:uppercase}
+  .home-uib h1{margin:0;font:800 clamp(38px,6vw,64px)/1 'Montserrat',sans-serif;letter-spacing:.01em}
+  #who{margin-top:8px;color:#dbe5ff;overflow-wrap:anywhere}
+  #logoutBtn{width:62px;height:62px;border:0;border-radius:2px;background:#ff3f55;color:#fff;font-size:28px;cursor:pointer;transition:.18s ease}
+  #logoutBtn:hover,#logoutBtn:focus-visible{background:#e32d44;transform:translateY(-2px)}
+  .home-uib__intro{margin-bottom:24px}.home-uib__intro h2{margin:0 0 5px;font:700 clamp(25px,3vw,32px)/1.2 'Montserrat',sans-serif}.home-uib__intro p{margin:0;color:#e3eaff}
+  .home-uib__main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .home-uib__secondary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+  .home-link{display:flex;color:#10245f;text-decoration:none;border:0;background:#fff;box-shadow:0 16px 38px rgba(2,18,70,.26);transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+  .home-link:hover{transform:translateY(-4px);background:#fff;box-shadow:0 20px 44px rgba(2,18,70,.28)}
+  .home-link:focus-visible{outline:4px solid #ffd45a;outline-offset:4px}
+  .home-link--main{min-height:190px;border-radius:2px;padding:26px;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+  .home-link--small{min-height:110px;border-radius:2px;padding:16px;align-items:center;gap:14px}
+  .home-icon{display:grid;place-items:center;flex:0 0 auto;color:#ff3f55;font-weight:700}
+    .home-link--main .home-icon{width:70px;height:70px;margin-bottom:14px;font-size:50px}
+  .home-link--small .home-icon{width:50px;height:50px;font-size:36px}
+    .home-link strong{display:block;font:600 23px/1.15 'Montserrat',sans-serif;letter-spacing:-.01em}.home-link small{display:block;margin-top:6px;color:#5c6785;font-size:14px;line-height:1.4}
+  #adminLinkWrap{margin-top:20px;text-align:center}#adminLinkWrap.hidden{display:none!important}
+  .admin-link{display:inline-flex;padding:11px 18px;border:1px solid #fff;border-radius:2px;font-weight:600;color:#fff;text-decoration:none;background:rgba(9,31,104,.64)}
+  @media(max-width:700px){
+    .home-uib{padding:18px 14px 40px}.home-uib__main,.home-uib__secondary{grid-template-columns:1fr}
+    .home-uib__top{align-items:center}.home-uib h1{font-size:clamp(35px,12vw,50px)}
+    #logoutBtn{width:54px;height:54px}
+    .home-uib__top>div{padding-left:54px}
+    .home-link--main{min-height:122px;flex-direction:row;justify-content:flex-start;text-align:left;gap:16px;padding:20px}
+    .home-link--main .home-icon{width:58px;height:58px;margin:0;font-size:42px}
+    .home-link--small{min-height:82px}.home-link strong{font-size:21px}
+  }
+  @media(prefers-reduced-motion:reduce){.home-link,#logoutBtn{transition:none}.home-link:hover,#logoutBtn:hover{transform:none}}
+
+  .home-icon{background:#ff3f55;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+  .i-practica{--ic:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M10 54l4-14L42 12a5 5 0 017 7L21 47z%22/%3E%3Cpath d=%22M36 18l10 10%22/%3E%3Cpath d=%22M10 54l14-4%22/%3E%3Cpath d=%22M30 56h24%22/%3E%3C/svg%3E")}
+  .i-estadistica{--ic:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M8 8v48h48%22/%3E%3Crect x=%2216%22 y=%2234%22 width=%228%22 height=%2216%22/%3E%3Crect x=%2229%22 y=%2222%22 width=%228%22 height=%2228%22/%3E%3Crect x=%2242%22 y=%2212%22 width=%228%22 height=%2238%22/%3E%3C/svg%3E")}
+  .i-convocatories{--ic:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%2210%22 y=%2212%22 width=%2244%22 height=%2242%22 rx=%223%22/%3E%3Cpath d=%22M10 25h44M22 7v10M42 7v10%22/%3E%3Cpath d=%22M20 35h8M36 35h8M20 44h8%22/%3E%3C/svg%3E")}
+  .i-recursos{--ic:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M32 16c-6-5-15-6-24-4v38c9-2 18-1 24 4 6-5 15-6 24-4V12c-9-2-18-1-24 4z%22/%3E%3Cpath d=%22M32 16v38%22/%3E%3C/svg%3E")}
+  .i-consell{--ic:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222.2%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M22 44c0-4-8-8-8-18a18 18 0 0136 0c0 10-8 14-8 18z%22/%3E%3Cpath d=%22M23 52h18M26 58h12%22/%3E%3Cpath d=%22M32 8V3M10 14l-4-3M54 14l4-3%22/%3E%3C/svg%3E")}
+</style>
+<div class="home-uib">
+  <div class="home-uib__inner">
+    <header class="home-uib__top">
+      <div>
+        <p class="home-uib__welcome">Benvinguts i benvingudes a</p>
+        <h1>CATALÀ UIB</h1>
+        <p class="home-uib__tag">Preparació CATALÀ UIB · Pràctica i convocatòries · Josep Peiró 2026</p>
+        <div id="who"></div>
+      </div>
+      <button id="logoutBtn" type="button" aria-label="Tanca la sessió" title="Tanca la sessió">↪</button>
+    </header>
+    <nav class="home-uib__main" aria-label="Accessos principals">
+      <a class="home-link home-link--main" href="#/practica">
+        <span class="home-icon i-practica" aria-hidden="true"></span>
+        <span><strong>Pràctica</strong><small>Recull clàssic, preparació i simulacre 2027</small></span>
+      </a>
+      <a class="home-link home-link--main" href="#/estadistica">
+        <span class="home-icon i-estadistica" aria-hidden="true"></span>
+        <span><strong>Estadístiques</strong><small>Resultats, evolució i preguntes resoltes</small></span>
+      </a>
+    </nav>
+    <nav class="home-uib__secondary" aria-label="Altres opcions">
+      <a class="home-link home-link--small" href="#/convocatories">
+        <span class="home-icon i-convocatories" aria-hidden="true"></span>
+        <span><strong>Convocatòries</strong><small>Proves reals d’anys anteriors</small></span>
+      </a>
+      <a class="home-link home-link--small" href="#/recursos">
+        <span class="home-icon i-recursos" aria-hidden="true"></span>
+        <span><strong>Recursos</strong><small>Dossiers i guies</small></span>
+      </a>
+      <a class="home-link home-link--small" href="#/consell">
+        <span class="home-icon i-consell" aria-hidden="true"></span>
+        <span><strong>Consell del dia</strong><small>Recomanació breu</small></span>
+      </a>
+    </nav>
+    <div id="adminLinkWrap" class="hidden">
+      <a class="admin-link" href="#/admin">🔒 Panell professor</a>
+    </div>
+  </div>
+</div>

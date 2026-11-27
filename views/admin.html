@@ -1,0 +1,86 @@
+<div class="min-h-screen px-4 py-8 md:px-8">
+
+  <div class="max-w-7xl mx-auto">
+
+    <div class="bg-white rounded-3xl shadow-lg p-8 mb-8">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-heading font-bold text-slate-800">
+            Panell professorat (CEPA)
+          </h2>
+          <p class="text-lg text-slate-600 mt-2">
+            Diagnòstic per categories i exportació (Pràctica vs Convocatòries UIB).
+          </p>
+        </div>
+        <a href="#/home" class="px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-medium transition">
+          ← Inici
+        </a>
+      </div>
+    </div>
+
+    <div class="bg-white rounded-3xl shadow-lg p-6 mb-8">
+      <div class="flex flex-wrap items-center gap-6">
+        <div class="text-lg font-semibold text-slate-800">Mode:</div>
+
+        <label class="flex items-center gap-2 text-lg text-slate-700">
+          <input type="radio" name="admMode" value="practica" checked> Pràctica
+        </label>
+
+        <label class="flex items-center gap-2 text-lg text-slate-700">
+          <input type="radio" name="admMode" value="convocatoria"> Convocatòries UIB
+        </label>
+
+        <div id="yearWrap" class="flex items-center gap-3 hidden">
+          <label class="text-lg text-slate-700">Any:</label>
+          <select id="admYear" class="px-4 py-2 text-lg rounded-xl border border-slate-300 bg-white"></select>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <label class="text-lg text-slate-700">Període:</label>
+          <select id="admRange" class="px-4 py-2 text-lg rounded-xl border border-slate-300 bg-white">
+            <option value="all">Tot</option>
+            <option value="7">Darrers 7 dies</option>
+            <option value="30">Darrers 30 dies</option>
+          </select>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <label class="text-lg text-slate-700">Cerca:</label>
+          <input id="admSearch" type="text" placeholder="email…" class="px-4 py-2 text-lg rounded-xl border border-slate-300 bg-white">
+        </div>
+
+        <button id="btnReload" class="px-6 py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold transition">
+          Recarrega
+        </button>
+      </div>
+
+      <div class="mt-6 flex flex-wrap gap-4">
+        <button id="btnExportStudentCat" class="bg-emerald-600 hover:bg-emerald-700 text-white px-6 py-3 rounded-xl font-bold">Export CSV · Alumne × Categoria</button>
+        <button id="btnExportGroupCat" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-xl font-bold">Export CSV · Grup × Categoria</button>
+        <button id="btnExportErrors" class="bg-amber-600 hover:bg-amber-700 text-white px-6 py-3 rounded-xl font-bold">Export CSV · Errades (detall)</button>
+      </div>
+
+      <div id="admStatus" class="mt-4 text-slate-600 text-lg"></div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-3xl shadow-lg p-6">
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">Alumnes</h3>
+        <div id="students" class="space-y-2">Carregant…</div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-lg p-6 lg:col-span-2">
+        <h3 class="text-2xl font-bold text-slate-800 mb-4">Resum del grup (per categories)</h3>
+        <div id="groupSummary" class="space-y-3">Carregant…</div>
+
+        <div class="mt-8">
+          <h4 class="text-xl font-bold text-slate-800 mb-3">Detall de l'alumne seleccionat</h4>
+          <div id="studentDetail" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-slate-700">
+            Selecciona un alumne.
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
