@@ -1,5 +1,5 @@
 // Pràctica UIB 2027 · Corpus revisat
-// Generat a partir de corpus_2027_352_preguntes_revisat.xlsx
+// Generat a partir de Banc_net336_421_accent-marc_social-dialectologia.csv
 // Opció D només quan és present.
 
 export const preguntes2027 = [
@@ -990,8 +990,8 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Lèxic, activitat 6. No adaptats: leitmotiv, remake, clown, copyright, attrezzo, thriller, western, overbooking. Adaptats: xofer, sandvitx."
   },
   {
-    "id": "2027_071",
-    "convocatoria": "2027",
+    "id": "2016_001",
+    "convocatoria": "2016",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Llibre de contemplació en Déu?",
     "opcions": {
@@ -1000,11 +1000,12 @@ export const preguntes2027 = [
       "C": "Jacint Verdaguer"
     },
     "resposta": "A",
-    "respostaText": "Ramon Llull"
+    "respostaText": "Ramon Llull",
+    "explicacio": ""
   },
   {
-    "id": "2027_072",
-    "convocatoria": "2027",
+    "id": "2016_002",
+    "convocatoria": "2016",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Terra baixa?",
     "opcions": {
@@ -1013,11 +1014,12 @@ export const preguntes2027 = [
       "C": "Marià Villangómez"
     },
     "resposta": "B",
-    "respostaText": "Àngel Guimerà"
+    "respostaText": "Àngel Guimerà",
+    "explicacio": ""
   },
   {
-    "id": "2027_073",
-    "convocatoria": "2027",
+    "id": "2017_001",
+    "convocatoria": "2017",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Solitud?",
     "opcions": {
@@ -1026,11 +1028,12 @@ export const preguntes2027 = [
       "C": "Víctor Català"
     },
     "resposta": "C",
-    "respostaText": "Víctor Català"
+    "respostaText": "Víctor Català",
+    "explicacio": ""
   },
   {
-    "id": "2027_074",
-    "convocatoria": "2027",
+    "id": "2018_001",
+    "convocatoria": "2018",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Llibre de les bèsties?",
     "opcions": {
@@ -1039,11 +1042,12 @@ export const preguntes2027 = [
       "C": "Jaume Roig"
     },
     "resposta": "B",
-    "respostaText": "Ramon Llull"
+    "respostaText": "Ramon Llull",
+    "explicacio": ""
   },
   {
-    "id": "2027_075",
-    "convocatoria": "2027",
+    "id": "2018_002",
+    "convocatoria": "2018",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de L’Espill?",
     "opcions": {
@@ -1052,11 +1056,12 @@ export const preguntes2027 = [
       "C": "Jaume Roig"
     },
     "resposta": "C",
-    "respostaText": "Jaume Roig"
+    "respostaText": "Jaume Roig",
+    "explicacio": ""
   },
   {
-    "id": "2027_076",
-    "convocatoria": "2027",
+    "id": "2018_003",
+    "convocatoria": "2018",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Diccionari català-valencià-balear?",
     "opcions": {
@@ -1065,11 +1070,12 @@ export const preguntes2027 = [
       "C": "Ramon Llull"
     },
     "resposta": "A",
-    "respostaText": "Antoni M. Alcover i Francesc de B. Moll"
+    "respostaText": "Antoni M. Alcover i Francesc de B. Moll",
+    "explicacio": ""
   },
   {
-    "id": "2027_077",
-    "convocatoria": "2027",
+    "id": "2020_001",
+    "convocatoria": "2020",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Josafat?",
     "opcions": {
@@ -1078,11 +1084,12 @@ export const preguntes2027 = [
       "C": "Joanot Martorell"
     },
     "resposta": "B",
-    "respostaText": "Prudenci Bertrana"
+    "respostaText": "Prudenci Bertrana",
+    "explicacio": ""
   },
   {
-    "id": "2027_078",
-    "convocatoria": "2027",
+    "id": "2022_001",
+    "convocatoria": "2022",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Llibre de meravelles?",
     "opcions": {
@@ -1091,11 +1098,12 @@ export const preguntes2027 = [
       "C": "Ramon Llull"
     },
     "resposta": "C",
-    "respostaText": "Ramon Llull"
+    "respostaText": "Ramon Llull",
+    "explicacio": ""
   },
   {
-    "id": "2027_079",
-    "convocatoria": "2027",
+    "id": "2022_002",
+    "convocatoria": "2022",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de La pell de brau?",
     "opcions": {
@@ -1104,11 +1112,12 @@ export const preguntes2027 = [
       "C": "Jaume Roig"
     },
     "resposta": "A",
-    "respostaText": "Salvador Espriu"
+    "respostaText": "Salvador Espriu",
+    "explicacio": ""
   },
   {
-    "id": "2027_080",
-    "convocatoria": "2027",
+    "id": "2023_001",
+    "convocatoria": "2023",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Romanç d’Evast e Blanquerna?",
     "opcions": {
@@ -1117,11 +1126,12 @@ export const preguntes2027 = [
       "C": "Josep Pla"
     },
     "resposta": "B",
-    "respostaText": "Ramon Llull"
+    "respostaText": "Ramon Llull",
+    "explicacio": ""
   },
   {
-    "id": "2027_081",
-    "convocatoria": "2027",
+    "id": "2023_002",
+    "convocatoria": "2023",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de El poema de la rosa als llavis?",
     "opcions": {
@@ -1130,11 +1140,12 @@ export const preguntes2027 = [
       "C": "Joan Salvat-Papasseit"
     },
     "resposta": "C",
-    "respostaText": "Joan Salvat-Papasseit"
+    "respostaText": "Joan Salvat-Papasseit",
+    "explicacio": ""
   },
   {
-    "id": "2027_082",
-    "convocatoria": "2027",
+    "id": "2025_001",
+    "convocatoria": "2025",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Llibre d’amic e amat?",
     "opcions": {
@@ -1143,11 +1154,12 @@ export const preguntes2027 = [
       "C": "Joanot Martorell"
     },
     "resposta": "A",
-    "respostaText": "Ramon Llull"
+    "respostaText": "Ramon Llull",
+    "explicacio": ""
   },
   {
-    "id": "2027_083",
-    "convocatoria": "2027",
+    "id": "2025_002",
+    "convocatoria": "2025",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Tirant lo Blanc?",
     "opcions": {
@@ -1156,11 +1168,12 @@ export const preguntes2027 = [
       "C": "Joan Ramis"
     },
     "resposta": "B",
-    "respostaText": "Joanot Martorell"
+    "respostaText": "Joanot Martorell",
+    "explicacio": ""
   },
   {
-    "id": "2027_084",
-    "convocatoria": "2027",
+    "id": "2026_001",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de L’Atlàntida?",
     "opcions": {
@@ -1169,11 +1182,12 @@ export const preguntes2027 = [
       "C": "Jacint Verdaguer"
     },
     "resposta": "C",
-    "respostaText": "Jacint Verdaguer"
+    "respostaText": "Jacint Verdaguer",
+    "explicacio": ""
   },
   {
-    "id": "2027_085",
-    "convocatoria": "2027",
+    "id": "2026_002",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Canigó?",
     "opcions": {
@@ -1182,11 +1196,12 @@ export const preguntes2027 = [
       "C": "Mercè Rodoreda"
     },
     "resposta": "A",
-    "respostaText": "Jacint Verdaguer"
+    "respostaText": "Jacint Verdaguer",
+    "explicacio": ""
   },
   {
-    "id": "2027_086",
-    "convocatoria": "2027",
+    "id": "2026_003",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Pàtria?",
     "opcions": {
@@ -1195,11 +1210,12 @@ export const preguntes2027 = [
       "C": "Víctor Català"
     },
     "resposta": "B",
-    "respostaText": "Jacint Verdaguer"
+    "respostaText": "Jacint Verdaguer",
+    "explicacio": ""
   },
   {
-    "id": "2027_087",
-    "convocatoria": "2027",
+    "id": "2026_004",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de El perquè de tot plegat?",
     "opcions": {
@@ -1208,11 +1224,12 @@ export const preguntes2027 = [
       "C": "Quim Monzó"
     },
     "resposta": "C",
-    "respostaText": "Quim Monzó"
+    "respostaText": "Quim Monzó",
+    "explicacio": ""
   },
   {
-    "id": "2027_088",
-    "convocatoria": "2027",
+    "id": "2026_005",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Mil cretins?",
     "opcions": {
@@ -1221,11 +1238,12 @@ export const preguntes2027 = [
       "C": "Pompeu Fabra"
     },
     "resposta": "A",
-    "respostaText": "Quim Monzó"
+    "respostaText": "Quim Monzó",
+    "explicacio": ""
   },
   {
-    "id": "2027_089",
-    "convocatoria": "2027",
+    "id": "2026_006",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Guadalajara?",
     "opcions": {
@@ -1234,11 +1252,12 @@ export const preguntes2027 = [
       "C": "Jacint Verdaguer"
     },
     "resposta": "B",
-    "respostaText": "Quim Monzó"
+    "respostaText": "Quim Monzó",
+    "explicacio": ""
   },
   {
-    "id": "2027_090",
-    "convocatoria": "2027",
+    "id": "2026_007",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de La magnitud de la tragèdia?",
     "opcions": {
@@ -1247,11 +1266,12 @@ export const preguntes2027 = [
       "C": "Quim Monzó"
     },
     "resposta": "C",
-    "respostaText": "Quim Monzó"
+    "respostaText": "Quim Monzó",
+    "explicacio": ""
   },
   {
-    "id": "2027_091",
-    "convocatoria": "2027",
+    "id": "2026_008",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Uf, va dir ell?",
     "opcions": {
@@ -1260,11 +1280,12 @@ export const preguntes2027 = [
       "C": "Joan Salvat-Papasseit"
     },
     "resposta": "A",
-    "respostaText": "Quim Monzó"
+    "respostaText": "Quim Monzó",
+    "explicacio": ""
   },
   {
-    "id": "2027_092",
-    "convocatoria": "2027",
+    "id": "2026_009",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de El quadern gris?",
     "opcions": {
@@ -1273,11 +1294,12 @@ export const preguntes2027 = [
       "C": "Josep Carner"
     },
     "resposta": "B",
-    "respostaText": "Josep Pla"
+    "respostaText": "Josep Pla",
+    "explicacio": ""
   },
   {
-    "id": "2027_093",
-    "convocatoria": "2027",
+    "id": "2026_010",
+    "convocatoria": "2026",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Els fruits saborosos?",
     "opcions": {
@@ -1286,10 +1308,11 @@ export const preguntes2027 = [
       "C": "Ramon Llull"
     },
     "resposta": "B",
-    "respostaText": "Josep Carner"
+    "respostaText": "Josep Carner",
+    "explicacio": ""
   },
   {
-    "id": "2027_094",
+    "id": "2027_071",
     "convocatoria": "2027",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Lucrècia?",
@@ -1299,10 +1322,11 @@ export const preguntes2027 = [
       "C": "Joan Ramis"
     },
     "resposta": "C",
-    "respostaText": "Joan Ramis"
+    "respostaText": "Joan Ramis",
+    "explicacio": ""
   },
   {
-    "id": "2027_095",
+    "id": "2027_072",
     "convocatoria": "2027",
     "categoria": "Literatura",
     "enunciat": "Qui és l’autor o autora de Sonets de Balansat?",
@@ -1312,10 +1336,11 @@ export const preguntes2027 = [
       "C": "Eugeni d’Ors"
     },
     "resposta": "A",
-    "respostaText": "Marià Villangómez"
+    "respostaText": "Marià Villangómez",
+    "explicacio": ""
   },
   {
-    "id": "2027_096",
+    "id": "2027_073",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "La romanització de la península Ibèrica, que va comportar la implantació del llatí, es va iniciar amb la invasió romana de l'any...",
@@ -1329,7 +1354,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: origen de la llengua. El llatí va arribar al territori de l'actual Catalunya amb la invasió romana de l'any 218 aC."
   },
   {
-    "id": "2027_097",
+    "id": "2027_074",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "El català, com les altres llengües romàniques, deriva...",
@@ -1343,7 +1368,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: origen de la llengua. El català deriva del llatí vulgar, no pas del llatí clàssic o escrit."
   },
   {
-    "id": "2027_098",
+    "id": "2027_075",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina d'aquestes classificacions de les llengües romàniques és correcta?",
@@ -1357,7 +1382,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: el català entre les llengües romàniques. Oriental: italià i romanès; occidental: galaicoportuguès, castellà, català, occità, francès, retoromànic i sard."
   },
   {
-    "id": "2027_099",
+    "id": "2027_076",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre l'oficialitat del català és correcta?",
@@ -1371,7 +1396,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: el domini lingüístic. A la Catalunya Nord i a l'Alguer el català no té estatus d'oficialitat i conviu amb el francès i l'italià."
   },
   {
-    "id": "2027_100",
+    "id": "2027_077",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Què és el Liber iudiciorum, també conegut com a Forum iudicum?",
@@ -1385,7 +1410,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: la formació de la llengua catalana. Les primeres mostres de català escrit daten del segle XI i vénen de la traducció d'aquest codi de lleis visigòtic."
   },
   {
-    "id": "2027_101",
+    "id": "2027_078",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina associació de text jurídic i segle és correcta?",
@@ -1399,7 +1424,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: el català en els documents jurídics. Usatges de Barcelona (XI), Furs de València (XIII), Llibre dels costums de Tortosa (XIII)."
   },
   {
-    "id": "2027_102",
+    "id": "2027_079",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "En quin any neix la Corona d'Aragó, fet que implica la consolidació d'una entitat política pròpia?",
@@ -1413,7 +1438,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: el català en els documents jurídics. Al segle XII (1151) neix la Corona d'Aragó."
   },
   {
-    "id": "2027_103",
+    "id": "2027_080",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre la poesia trobadoresca és correcta?",
@@ -1427,7 +1452,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català a l'edat mitjana: la poesia trobadoresca. Escrivien en provençal o occità; Jordi de Sant Jordi i Gilabert de Pròixita són poetes del segle XV, com Ausiàs March."
   },
   {
-    "id": "2027_104",
+    "id": "2027_081",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina associació crònica–característica és correcta?",
@@ -1441,7 +1466,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català a l'edat mitjana: les cròniques. Jaume I: estil col·loquial; Desclot: una de les de més valor literari; Muntaner: la més extensa."
   },
   {
-    "id": "2027_105",
+    "id": "2027_082",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quin cronista, que s'ha identificat amb Bernat Escrivà, es presenta com un historiador rigorós que dona més importància a la documentació consultada que als fets viscuts?",
@@ -1455,7 +1480,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català a l'edat mitjana: les cròniques. Desclot (a diferència de Jaume I i Muntaner) valora més la documentació que els fets viscuts."
   },
   {
-    "id": "2027_106",
+    "id": "2027_083",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina associació crònica–període històric és correcta?",
@@ -1469,7 +1494,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català a l'edat mitjana: les cròniques. Desclot narra des d'Alfons el Cast fins a Pere el Gran; Muntaner, des de Jaume I fins a Alfons el Benigne."
   },
   {
-    "id": "2027_107",
+    "id": "2027_084",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quin era l'objectiu de Ramon Llull a partir dels 30 anys i amb quins mitjans el perseguia?",
@@ -1483,7 +1508,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català a l'edat mitjana: Ramon Llull. Es consagrà a la predicació, no a través de la violència sinó de la raó i la filosofia."
   },
   {
-    "id": "2027_108",
+    "id": "2027_085",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre la Cancelleria Reial és correcta?",
@@ -1497,7 +1522,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català a l'edat mitjana: el paper unificador de la Cancelleria Reial. Fundada al s. XII; reforma de 1344; català, llatí i aragonès."
   },
   {
-    "id": "2027_109",
+    "id": "2027_086",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre Bernat Metge és correcta?",
@@ -1511,7 +1536,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català a l'edat mitjana: la Cancelleria Reial. Metge (1347-1413) fou la figura més destacada de la Cancelleria; Lo somni (1399)."
   },
   {
-    "id": "2027_110",
+    "id": "2027_087",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina successió de fets és correcta?",
@@ -1525,7 +1550,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Del segle d'or a la Renaixença: el segle d'or. 1410 mor Martí l'Humà; 1412 Compromís de Casp i entronització dels Trastàmara."
   },
   {
-    "id": "2027_111",
+    "id": "2027_088",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre Tirant lo Blanc (1490) és correcta?",
@@ -1539,7 +1564,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Del segle d'or a la Renaixença: narrativa. Tirant lo Blanc (1490), de Joanot Martorell (València, c. 1413)."
   },
   {
-    "id": "2027_112",
+    "id": "2027_089",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina associació autor–obra–any–caràcter és correcta?",
@@ -1553,7 +1578,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Del segle d'or a la Renaixença: narrativa. Turmeda (1352-1423) i la seva Disputa de l'ase (1417)."
   },
   {
-    "id": "2027_113",
+    "id": "2027_090",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre Ausiàs March és correcta?",
@@ -1567,7 +1592,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Del segle d'or a la Renaixença: poesia. Ausiàs March abandonà l'occità; la seva obra marca un cim de la poesia i de la llengua catalanes."
   },
   {
-    "id": "2027_114",
+    "id": "2027_091",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina associació decret de Nova Planta–territori–any és correcta?",
@@ -1581,7 +1606,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Del segle d'or a la Renaixença: la «decadència». València 1707, Mallorca i les Pitiüses 1715, Catalunya 1716."
   },
   {
-    "id": "2027_115",
+    "id": "2027_092",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina associació autor–obra del període de la «decadència» és correcta?",
@@ -1595,7 +1620,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Del segle d'or a la Renaixença: la «decadència». Garcia (poesia humorística), Fontanella (barroc, Lo desengany) i el baró de Maldà (Calaix de sastre)."
   },
   {
-    "id": "2027_116",
+    "id": "2027_093",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre els Jocs Florals és correcta?",
@@ -1609,7 +1634,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, Història: el segle XIX, la Renaixença. Els Jocs Florals foren recuperats el 1859; eixos temàtics: pàtria, fe i amor."
   },
   {
-    "id": "2027_117",
+    "id": "2027_094",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina afirmació sobre la Mancomunitat de Catalunya és correcta?",
@@ -1623,7 +1648,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català als segles XX i XXI: el segle XX. Mancomunitat (1914-1925), presidida per Prat de la Riba, amb dues línies: desenvolupament econòmic i llengua i cultura."
   },
   {
-    "id": "2027_118",
+    "id": "2027_095",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quina associació de fets i anys és correcta?",
@@ -1637,7 +1662,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català als segles XX i XXI: el segle XX. 1913 Normes ortogràfiques; 1917 Diccionari ortogràfic; 1962 Diccionari català-valencià-balear (Alcover i Moll)."
   },
   {
-    "id": "2027_119",
+    "id": "2027_096",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quins poetes es donen a conèixer durant la tolerància final del franquisme?",
@@ -1651,7 +1676,7 @@ export const preguntes2027 = [
     "explicacio": "Marc sociolingüístic B2, El català als segles XX i XXI: el final de la dictadura. Estellés (valencià), Llompart i Bonet (mallorquins); Costa i Llobera i Alcover són de l'Escola Mallorquina."
   },
   {
-    "id": "2027_120",
+    "id": "2027_097",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre l’origen del català. Indica quina és.",
@@ -1665,7 +1690,7 @@ export const preguntes2027 = [
     "explicacio": "El català és una llengua romànica formada a partir del llatí vulgar com a conseqüència de la romanització."
   },
   {
-    "id": "2027_121",
+    "id": "2027_098",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions relaciona correctament tres conceptes històrics. Indica quina és.",
@@ -1679,7 +1704,7 @@ export const preguntes2027 = [
     "explicacio": "La romanització difongué el llatí; el substrat procedeix de llengües anteriors i el superstrat de llengües posteriors."
   },
   {
-    "id": "2027_122",
+    "id": "2027_099",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre la formació del català. Indica quina és.",
@@ -1693,7 +1718,7 @@ export const preguntes2027 = [
     "explicacio": "El català es diferencià progressivament del llatí a l’àrea nord-oriental de la península i s’estengué territorialment durant l’edat mitjana."
   },
   {
-    "id": "2027_123",
+    "id": "2027_100",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions ordena correctament tres etapes de la història lingüística. Indica quina és.",
@@ -1707,7 +1732,7 @@ export const preguntes2027 = [
     "explicacio": "La romanització precedeix la formació del català, i aquesta és anterior a l’expansió medieval."
   },
   {
-    "id": "2027_124",
+    "id": "2027_101",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres dades correctes sobre dos dels primers textos conservats en català. Indica quina és.",
@@ -1721,7 +1746,7 @@ export const preguntes2027 = [
     "explicacio": "La traducció catalana del Liber iudiciorum és de caràcter jurídic i les Homilies d’Organyà són religioses; tots dos són testimonis primerencs del català escrit."
   },
   {
-    "id": "2027_125",
+    "id": "2027_102",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions associa correctament tres textos medievals amb el seu àmbit. Indica quina és.",
@@ -1735,7 +1760,7 @@ export const preguntes2027 = [
     "explicacio": "Les Homilies són textos religiosos; els Usatges i els Furs pertanyen a l’àmbit jurídic."
   },
   {
-    "id": "2027_126",
+    "id": "2027_103",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre la poesia trobadoresca. Indica quina és.",
@@ -1749,7 +1774,7 @@ export const preguntes2027 = [
     "explicacio": "La lírica trobadoresca catalana s’escrivia en occità, es desenvolupava en ambients cortesans i tractava sovint l’amor cortès."
   },
   {
-    "id": "2027_127",
+    "id": "2027_104",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions diferencia correctament «trobador», «joglar» i «occità». Indica quina és.",
@@ -1763,7 +1788,7 @@ export const preguntes2027 = [
     "explicacio": "El trobador componia els poemes; el joglar els interpretava o difonia; l’occità era la llengua de la lírica trobadoresca."
   },
   {
-    "id": "2027_128",
+    "id": "2027_105",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté els noms vinculats a les quatre grans cròniques medievals catalanes. Indica quina és.",
@@ -1777,7 +1802,7 @@ export const preguntes2027 = [
     "explicacio": "Les quatre grans cròniques s’associen a Jaume I, Bernat Desclot, Ramon Muntaner i Pere el Cerimoniós."
   },
   {
-    "id": "2027_129",
+    "id": "2027_106",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres característiques correctes de les grans cròniques. Indica quina és.",
@@ -1791,7 +1816,7 @@ export const preguntes2027 = [
     "explicacio": "Les cròniques narren fets històrics, reforcen la legitimitat reial i sovint incorporen experiències o testimonis directes."
   },
   {
-    "id": "2027_130",
+    "id": "2027_107",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions relaciona correctament tres cròniques amb els seus autors. Indica quina és.",
@@ -1805,7 +1830,7 @@ export const preguntes2027 = [
     "explicacio": "El Llibre dels fets s’atribueix a Jaume I; les cròniques de Bernat Desclot i Ramon Muntaner s’associen als autors que els donen nom."
   },
   {
-    "id": "2027_131",
+    "id": "2027_108",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre Ramon Llull. Indica quina és.",
@@ -1819,7 +1844,7 @@ export const preguntes2027 = [
     "explicacio": "Segons el manual, Ramon Llull emprà el català, el llatí i l’àrab; contribuí decisivament a la prosa catalana i orientà bona part de l’obra a una finalitat religiosa i doctrinal."
   },
   {
-    "id": "2027_132",
+    "id": "2027_109",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres obres de Ramon Llull. Indica quina és.",
@@ -1833,7 +1858,7 @@ export const preguntes2027 = [
     "explicacio": "Llibre de meravelles, Llibre d’Amic e Amat i Blanquerna són obres de Ramon Llull."
   },
   {
-    "id": "2027_133",
+    "id": "2027_110",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions associa correctament tres elements de l’obra de Ramon Llull. Indica quina és.",
@@ -1847,7 +1872,7 @@ export const preguntes2027 = [
     "explicacio": "Blanquerna és una novel·la; Fèlix protagonitza el Llibre de meravelles, i l’Art és el sistema lul·lià de demostració."
   },
   {
-    "id": "2027_134",
+    "id": "2027_111",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre la Cancelleria Reial. Indica quina és.",
@@ -1861,7 +1886,7 @@ export const preguntes2027 = [
     "explicacio": "La Cancelleria redactava documents de la Corona i contribuí a crear i difondre un model culte i unitari de prosa catalana."
   },
   {
-    "id": "2027_135",
+    "id": "2027_112",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres trets associats al model de prosa de la Cancelleria Reial. Indica quina és.",
@@ -1875,7 +1900,7 @@ export const preguntes2027 = [
     "explicacio": "La prosa cancelleresca presenta regularitat, influència llatina i una tendència clara a la unitat formal."
   },
   {
-    "id": "2027_136",
+    "id": "2027_113",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre Bernat Metge. Indica quina és.",
@@ -1889,7 +1914,7 @@ export const preguntes2027 = [
     "explicacio": "Bernat Metge estigué vinculat a la Cancelleria Reial, és autor de Lo somni i és una figura central de l’humanisme català."
   },
   {
-    "id": "2027_137",
+    "id": "2027_114",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres factors que afavoriren l’expansió medieval del català. Indica quina és.",
@@ -1903,7 +1928,7 @@ export const preguntes2027 = [
     "explicacio": "Les conquestes de Mallorca i València i l’expansió mediterrània de la Corona d’Aragó afavoriren l’extensió territorial del català."
   },
   {
-    "id": "2027_138",
+    "id": "2027_115",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions ordena cronològicament tres processos o realitats històriques. Indica quina és.",
@@ -1917,7 +1942,7 @@ export const preguntes2027 = [
     "explicacio": "La romanització és anterior a l’aparició dels primers textos catalans, i aquests precedeixen la consolidació del model de prosa de la Cancelleria Reial."
   },
   {
-    "id": "2027_139",
+    "id": "2027_116",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions resumeix correctament tres fites de la llengua catalana medieval. Indica quina és.",
@@ -1931,7 +1956,7 @@ export const preguntes2027 = [
     "explicacio": "Durant l’edat mitjana apareixen els primers textos, el català s’expandeix territorialment i es consolida com a llengua de cultura i administració."
   },
   {
-    "id": "2027_140",
+    "id": "2027_117",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre el segle d’or de la literatura catalana. Indica quina és.",
@@ -1945,7 +1970,7 @@ export const preguntes2027 = [
     "explicacio": "El segle XV és el segle d’or: el català tenia una gran difusió i produí obres cabdals de la literatura clàssica."
   },
   {
-    "id": "2027_141",
+    "id": "2027_118",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions relaciona correctament tres fets del segle XV. Indica quina és.",
@@ -1959,7 +1984,7 @@ export const preguntes2027 = [
     "explicacio": "Martí l’Humà morí sense hereu el 1410; el Compromís de Casp i l’entronització dels Trastàmara tingueren lloc el 1412."
   },
   {
-    "id": "2027_142",
+    "id": "2027_119",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions associa correctament tres obres del segle d’or amb el seu gènere o autoria. Indica quina és.",
@@ -1973,7 +1998,7 @@ export const preguntes2027 = [
     "explicacio": "Curial e Güelfa és una novel·la cavalleresca; Tirant lo Blanc és de Joanot Martorell, i Disputa de l’ase, d’Anselm Turmeda."
   },
   {
-    "id": "2027_143",
+    "id": "2027_120",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre Ausiàs March. Indica quina és.",
@@ -1987,7 +2012,7 @@ export const preguntes2027 = [
     "explicacio": "Ausiàs March fou un poeta valencià del segle XV que abandonà el provençal i renovà la poesia en català."
   },
   {
-    "id": "2027_144",
+    "id": "2027_121",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres autors o obres vinculats al segle d’or. Indica quina és.",
@@ -2001,7 +2026,7 @@ export const preguntes2027 = [
     "explicacio": "Ausiàs March, Joanot Martorell i Curial e Güelfa pertanyen al context literari del segle XV."
   },
   {
-    "id": "2027_145",
+    "id": "2027_122",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre la «Decadència». Indica quina és.",
@@ -2015,7 +2040,7 @@ export const preguntes2027 = [
     "explicacio": "La denominada Decadència abraça aproximadament els segles XVI-XVIII: retrocedeix la literatura culta, però es manté la tradició popular."
   },
   {
-    "id": "2027_146",
+    "id": "2027_123",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions relaciona correctament tres decrets de Nova Planta amb el territori i l’any. Indica quina és.",
@@ -2029,7 +2054,7 @@ export const preguntes2027 = [
     "explicacio": "Els decrets s’aplicaren a València el 1707, a Mallorca i les Pitiüses el 1715 i a Catalunya el 1716."
   },
   {
-    "id": "2027_147",
+    "id": "2027_124",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres conseqüències o trets associats als decrets de Nova Planta. Indica quina és.",
@@ -2043,7 +2068,7 @@ export const preguntes2027 = [
     "explicacio": "Els decrets aboliren institucions pròpies, imposaren l’organització castellana i agreujaren el retrocés formal del català."
   },
   {
-    "id": "2027_148",
+    "id": "2027_125",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions associa correctament tres autors de la Decadència amb una obra o caracterització. Indica quina és.",
@@ -2057,7 +2082,7 @@ export const preguntes2027 = [
     "explicacio": "Francesc Vicent Garcia conreà poesia humorística; Fontanella és autor de Lo desengany, i el baró de Maldà, de Calaix de sastre."
   },
   {
-    "id": "2027_149",
+    "id": "2027_126",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre la Renaixença. Indica quina és.",
@@ -2071,7 +2096,7 @@ export const preguntes2027 = [
     "explicacio": "La Renaixença s’inicia simbòlicament el 1833 i impulsa la recuperació lingüística, cultural i nacional."
   },
   {
-    "id": "2027_150",
+    "id": "2027_127",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions relaciona correctament tres dades de l’inici de la Renaixença. Indica quina és.",
@@ -2085,7 +2110,7 @@ export const preguntes2027 = [
     "explicacio": "Bonaventura Carles Aribau publicà La Pàtria el 1833 a la revista El Vapor."
   },
   {
-    "id": "2027_151",
+    "id": "2027_128",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres característiques del Romanticisme i la Renaixença. Indica quina és.",
@@ -2099,7 +2124,7 @@ export const preguntes2027 = [
     "explicacio": "El Romanticisme afavorí la recuperació del passat, la identitat, la llengua i el folklore popular."
   },
   {
-    "id": "2027_152",
+    "id": "2027_129",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres dades correctes sobre els Jocs Florals restaurats. Indica quina és.",
@@ -2113,7 +2138,7 @@ export const preguntes2027 = [
     "explicacio": "Els Jocs Florals es restauraren el 1859 com a certamen poètic centrat en pàtria, fe i amor."
   },
   {
-    "id": "2027_153",
+    "id": "2027_130",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre els Jocs Florals. Indica quina és.",
@@ -2127,7 +2152,7 @@ export const preguntes2027 = [
     "explicacio": "Rubió i Ors i Milà i Fontanals contribuïren a restaurar-los; se celebraven a la primavera i els tres premis donaven el títol de Mestre en Gai Saber."
   },
   {
-    "id": "2027_154",
+    "id": "2027_131",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres autors vinculats a la Renaixença. Indica quina és.",
@@ -2141,7 +2166,7 @@ export const preguntes2027 = [
     "explicacio": "Verdaguer, Guimerà i Oller són figures destacades de la Renaixença."
   },
   {
-    "id": "2027_155",
+    "id": "2027_132",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions relaciona correctament tres fets de la normativització. Indica quina és.",
@@ -2155,7 +2180,7 @@ export const preguntes2027 = [
     "explicacio": "L’Institut d’Estudis Catalans es fundà el 1907; publicà les Normes ortogràfiques el 1913 i el Diccionari ortogràfic el 1917."
   },
   {
-    "id": "2027_156",
+    "id": "2027_133",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres dades correctes sobre la Mancomunitat de Catalunya. Indica quina és.",
@@ -2169,7 +2194,7 @@ export const preguntes2027 = [
     "explicacio": "La Mancomunitat funcionà entre 1914 i 1925, agrupà les quatre diputacions catalanes i tingué Prat de la Riba com a primer president."
   },
   {
-    "id": "2027_157",
+    "id": "2027_134",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions associa correctament moviments i autors del primer terç del segle XX. Indica quina és.",
@@ -2183,7 +2208,7 @@ export const preguntes2027 = [
     "explicacio": "Rusiñol i Maragall s’associen al Modernisme; Carner i Ors, al Noucentisme; Costa i Llobera i Joan Alcover, a l’Escola Mallorquina."
   },
   {
-    "id": "2027_158",
+    "id": "2027_135",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres afirmacions correctes sobre la Guerra Civil i el franquisme. Indica quina és.",
@@ -2197,7 +2222,7 @@ export const preguntes2027 = [
     "explicacio": "La Guerra Civil tingué lloc entre 1936 i 1939; la dictadura reprimí el català, que sobrevisqué en espais privats, clandestins i de l’exili."
   },
   {
-    "id": "2027_159",
+    "id": "2027_136",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres elements de la represa cultural durant el franquisme. Indica quina és.",
@@ -2211,7 +2236,7 @@ export const preguntes2027 = [
     "explicacio": "La represa inclogué projectes editorials de l’exili, Edicions 62 i l’impuls de l’Editorial Moll i del Diccionari català-valencià-balear."
   },
   {
-    "id": "2027_160",
+    "id": "2027_137",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions conté tres conseqüències de la recuperació democràtica. Indica quina és.",
@@ -2225,7 +2250,7 @@ export const preguntes2027 = [
     "explicacio": "Amb la democràcia es recuperaren institucions, s’establí la cooficialitat i s’aprovaren lleis de normalització lingüística."
   },
   {
-    "id": "2027_161",
+    "id": "2027_138",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Una d’aquestes opcions resumeix correctament tres grans etapes de la història contemporània del català. Indica quina és.",
@@ -2239,7 +2264,7 @@ export const preguntes2027 = [
     "explicacio": "La Renaixença recuperà llengua i cultura; el període fabrià fixà la normativa, i la democràcia afavorí la recuperació institucional i jurídica."
   },
   {
-    "id": "2027_162",
+    "id": "2027_139",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "El Liber iudiciorum, també conegut com a Forum iudicum, és",
@@ -2253,7 +2278,7 @@ export const preguntes2027 = [
     "explicacio": "El Liber iudiciorum o Forum iudicum és la traducció catalana d’un antic codi jurídic visigòtic."
   },
   {
-    "id": "2027_163",
+    "id": "2027_140",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Qui va ser la figura més destacada de la Cancelleria Reial i autor de Lo somni?",
@@ -2267,7 +2292,7 @@ export const preguntes2027 = [
     "explicacio": "Bernat Metge fou una figura destacada de la Cancelleria Reial i és l’autor de Lo somni, publicat el 1399."
   },
   {
-    "id": "2027_164",
+    "id": "2027_141",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quins autors van iniciar el seu ascens literari en els Jocs Florals?",
@@ -2281,7 +2306,7 @@ export const preguntes2027 = [
     "explicacio": "Jacint Verdaguer, Àngel Guimerà i Narcís Oller iniciaren o consolidaren la seva projecció literària gràcies als Jocs Florals."
   },
   {
-    "id": "2027_165",
+    "id": "2027_142",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Qui va ser la figura cabdal en la normativització del català modern?",
@@ -2295,7 +2320,7 @@ export const preguntes2027 = [
     "explicacio": "Pompeu Fabra dirigí la codificació moderna del català i fixà les bases de l’ortografia, la gramàtica i el lèxic normatius."
   },
   {
-    "id": "2027_166",
+    "id": "2027_143",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "A partir dels anys 2000, un factor clau en l'evolució sociolingüística del català és",
@@ -2309,7 +2334,7 @@ export const preguntes2027 = [
     "explicacio": "Les migracions dels anys 2000 contribuïren a configurar una societat més multilingüe als territoris de parla catalana."
   },
   {
-    "id": "2027_167",
+    "id": "2027_144",
     "convocatoria": "2027",
     "categoria": "Marc social, cultural i històric",
     "enunciat": "Quin és el primer text en prosa no jurídic escrit directament en català?",
@@ -2323,7 +2348,7 @@ export const preguntes2027 = [
     "explicacio": "Les Homilies d’Organyà, datades entre els segles XII i XIII, són el primer text extens en prosa no jurídica escrit directament en català."
   },
   {
-    "id": "2027_168",
+    "id": "2027_145",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció conté tres substantius. Indica quina és.",
@@ -2337,7 +2362,7 @@ export const preguntes2027 = [
     "explicacio": "Miler, situació i risc són substantius; les altres sèries estan formades per adjectius."
   },
   {
-    "id": "2027_169",
+    "id": "2027_146",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció conté tres substantius. Indica quina és.",
@@ -2351,7 +2376,7 @@ export const preguntes2027 = [
     "explicacio": "Incentius, cotxes i vendes són substantius."
   },
   {
-    "id": "2027_170",
+    "id": "2027_147",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie presenta correctament el femení?",
@@ -2365,7 +2390,7 @@ export const preguntes2027 = [
     "explicacio": "Sogra, amiga i hereva són els femenins correctes de sogre, amic i hereu."
   },
   {
-    "id": "2027_171",
+    "id": "2027_148",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció conté adjectius d’una terminació. Indica quina és.",
@@ -2379,7 +2404,7 @@ export const preguntes2027 = [
     "explicacio": "Rectangular, principal i sorprenent mantenen una mateixa forma per al masculí i el femení."
   },
   {
-    "id": "2027_172",
+    "id": "2027_149",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció conté adjectius d’una terminació. Indica quina és.",
@@ -2393,7 +2418,7 @@ export const preguntes2027 = [
     "explicacio": "Capitular, rectoral i principal són adjectius d’una terminació."
   },
   {
-    "id": "2027_173",
+    "id": "2027_150",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie presenta correctament els plurals femenins?",
@@ -2407,7 +2432,7 @@ export const preguntes2027 = [
     "explicacio": "Els plurals femenins correctes són antigues, romàniques i gregues."
   },
   {
-    "id": "2027_174",
+    "id": "2027_151",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció conté tres adjectius. Indica quina és.",
@@ -2421,7 +2446,7 @@ export const preguntes2027 = [
     "explicacio": "Sant, antic i romànic són adjectius."
   },
   {
-    "id": "2027_175",
+    "id": "2027_152",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció conté tres adjectius. Indica quina és.",
@@ -2435,7 +2460,7 @@ export const preguntes2027 = [
     "explicacio": "Pobre, tardà i sorprenent són adjectius."
   },
   {
-    "id": "2027_176",
+    "id": "2027_153",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció presenta tres articles ben apostrofats. Indica quina és.",
@@ -2449,7 +2474,7 @@ export const preguntes2027 = [
     "explicacio": "S’apostrofen els articles el i la davant mots començats per vocal o hac muda, amb les excepcions corresponents."
   },
   {
-    "id": "2027_177",
+    "id": "2027_154",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció presenta tres formes correctes. Indica quina és.",
@@ -2463,7 +2488,7 @@ export const preguntes2027 = [
     "explicacio": "La universitat i la història no s’apostrofen perquè comencen per i o u àtones; l’Índia sí que s’apostrofa perquè la i inicial és tònica."
   },
   {
-    "id": "2027_178",
+    "id": "2027_155",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció presenta tres formes correctes. Indica quina és.",
@@ -2477,7 +2502,7 @@ export const preguntes2027 = [
     "explicacio": "Davant una i davant noms femenins començats per u o i tòniques, l’article la no s’apostrofa; l’ungla sí que s’apostrofa."
   },
   {
-    "id": "2027_179",
+    "id": "2027_156",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie empra correctament «llur» o «llurs»?",
@@ -2491,7 +2516,7 @@ export const preguntes2027 = [
     "explicacio": "Llur concorda amb un nom singular i llurs amb un nom plural; el posseïdor ha de ser plural."
   },
   {
-    "id": "2027_180",
+    "id": "2027_157",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie de numerals està ben escrita?",
@@ -2505,7 +2530,7 @@ export const preguntes2027 = [
     "explicacio": "Trenta-tres i vint-i-dos duen guionet; cent nou s’escriu sense guionet."
   },
   {
-    "id": "2027_181",
+    "id": "2027_158",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie de numerals està ben escrita?",
@@ -2519,7 +2544,7 @@ export const preguntes2027 = [
     "explicacio": "Dos-cents, seixanta-vuit i vint-i-quatre segueixen les regles d’escriptura dels numerals compostos."
   },
   {
-    "id": "2027_182",
+    "id": "2027_159",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només una opció conté tres indefinits. Indica quina és.",
@@ -2533,7 +2558,7 @@ export const preguntes2027 = [
     "explicacio": "Qualsevol, algun i cap són determinants o pronoms indefinits, segons l’ús."
   },
   {
-    "id": "2027_183",
+    "id": "2027_160",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie completa correctament les construccions?",
@@ -2547,7 +2572,7 @@ export const preguntes2027 = [
     "explicacio": "Cap acompanya dubte, gens de quantifica pa i ningú fa referència a persones."
   },
   {
-    "id": "2027_184",
+    "id": "2027_161",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie presenta usos correctes de «res», «ningú» i «cap»?",
@@ -2561,7 +2586,7 @@ export const preguntes2027 = [
     "explicacio": "Res es refereix a coses, ningú a persones i cap acompanya un substantiu comptable."
   },
   {
-    "id": "2027_185",
+    "id": "2027_162",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie presenta correctament «tant», «tan» i «quant»?",
@@ -2575,7 +2600,7 @@ export const preguntes2027 = [
     "explicacio": "Tant funciona com a quantitatiu o adverbi; tan modifica un adjectiu; quant expressa quantitat."
   },
   {
-    "id": "2027_186",
+    "id": "2027_163",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie conté tres construccions normatives?",
@@ -2589,7 +2614,7 @@ export const preguntes2027 = [
     "explicacio": "Prou, força i gaire són invariables en aquestes construccions i s’usen sense de davant el substantiu."
   },
   {
-    "id": "2027_187",
+    "id": "2027_164",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie presenta tres combinacions correctes de verb i pronom feble?",
@@ -2603,7 +2628,7 @@ export const preguntes2027 = [
     "explicacio": "Digue’ls-ho, aixequeu-vos-en i se’n va presenten correctament l’apòstrof i els guionets."
   },
   {
-    "id": "2027_188",
+    "id": "2027_165",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie presenta correctament els pronoms darrere un infinitiu?",
@@ -2617,7 +2642,7 @@ export const preguntes2027 = [
     "explicacio": "Darrere un infinitiu, els pronoms s’uneixen al verb amb guionet i adopten la forma corresponent."
   },
   {
-    "id": "2027_189",
+    "id": "2027_166",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie presenta correctament els pronoms davant un verb conjugat?",
@@ -2631,7 +2656,7 @@ export const preguntes2027 = [
     "explicacio": "Me’n vaig, t’ho dic i se’l mira presenten correctament les combinacions pronominals."
   },
   {
-    "id": "2027_190",
+    "id": "2027_167",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina sèrie substitueix correctament complements introduïts per «de»?",
@@ -2645,7 +2670,7 @@ export const preguntes2027 = [
     "explicacio": "El pronom en substitueix complements introduïts per de: en parla, en torna i se’n recorda."
   },
   {
-    "id": "2027_191",
+    "id": "2027_168",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només en un d'aquests conjunts tots els adverbis són de temps. Quin és?",
@@ -2659,7 +2684,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Morfologia: els adverbis, activitat 1. Temps: sempre, sovint, mai, abans; manera: igual, simplement; quantitat: tant, més, gaire."
   },
   {
-    "id": "2027_192",
+    "id": "2027_169",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només en un d'aquests conjunts totes les locucions adverbials indiquen la manera de caminar o de moure's. Quin és?",
@@ -2673,7 +2698,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Morfologia: els adverbis, activitat 6: manera de caminar o de moure's: a coll, a capgirells, de sobines, d'esquitllentes, a correculta, de bracet; manera de ser o d'actuar: de mala vida, gat vell."
   },
   {
-    "id": "2027_193",
+    "id": "2027_170",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només en un d'aquests conjunts tots els pronoms són adverbials. Quin és?",
@@ -2687,7 +2712,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Morfologia: els pronoms, activitat 2: pronoms adverbials en, n', ne; forma neutra ho; pronom indefinit ningú."
   },
   {
-    "id": "2027_194",
+    "id": "2027_171",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només en una tirallonga tots els temps verbals estan ben identificats. Quina és?",
@@ -2701,7 +2726,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Morfologia: el verb, activitat 2: imperfet d'indicatiu: expressava; imperfet de subjuntiu: malmetessin; passat simple: recollí; passat perifràstic: vaig trobar."
   },
   {
-    "id": "2027_195",
+    "id": "2027_172",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Quina és la sèrie correcta de formes del verb saber per a la 2a persona del plural (present d'indicatiu, imperfet d'indicatiu, futur, condicional i imperfet de subjuntiu)?",
@@ -2715,7 +2740,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Morfologia: els verbs irregulars, activitat 4c: sabeu, sabíeu, sabreu, sabríeu, sabéssiu. Sapigueu, sabíem i sabran surten a l'activitat 13."
   },
   {
-    "id": "2027_196",
+    "id": "2027_173",
     "convocatoria": "2027",
     "categoria": "Morfologia",
     "enunciat": "Només en una tirallonga tots els adjectius tenen una sola terminació per al masculí i el femení. Quina és?",
@@ -2729,7 +2754,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Morfologia: l'adjectiu, activitat 2: una terminació: rectangular, capitular, rectoral, principal, sorprenent; dues: sant/santa, pobre/pobra."
   },
   {
-    "id": "2027_197",
+    "id": "2027_174",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2743,7 +2768,7 @@ export const preguntes2027 = [
     "explicacio": "«Sòlid» du accent obert perquè és una paraula plana acabada en consonant; «història» du accent obert i és esdrúixola."
   },
   {
-    "id": "2027_198",
+    "id": "2027_175",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2757,7 +2782,7 @@ export const preguntes2027 = [
     "explicacio": "La forma correcta és «peroné», amb accent tancat, i «créixer», també amb accent tancat."
   },
   {
-    "id": "2027_199",
+    "id": "2027_176",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2771,7 +2796,7 @@ export const preguntes2027 = [
     "explicacio": "La forma correcta és «rèptil», amb accent obert, i «magnetòfon», amb accent obert sobre la primera o."
   },
   {
-    "id": "2027_200",
+    "id": "2027_177",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2785,7 +2810,7 @@ export const preguntes2027 = [
     "explicacio": "«Període», «diòptria», «èczema», «olimpíada» i «pneumònia» duen accent. Són mots que sovint generen dubtes per diferència amb el castellà."
   },
   {
-    "id": "2027_201",
+    "id": "2027_178",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2799,7 +2824,7 @@ export const preguntes2027 = [
     "explicacio": "Les formes normatives són «interès», «bèstia», «bòlid», «còncau» i «església»."
   },
   {
-    "id": "2027_202",
+    "id": "2027_179",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2813,7 +2838,7 @@ export const preguntes2027 = [
     "explicacio": "Totes les paraules de l’opció C estan accentuades correctament. «Furóncol» i «escórpora» duen accent tancat."
   },
   {
-    "id": "2027_203",
+    "id": "2027_180",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2827,7 +2852,7 @@ export const preguntes2027 = [
     "explicacio": "Les vocals tòniques correctes són les de «préstec», «préssec», «feréstec», «cérvol» i «néixer»."
   },
   {
-    "id": "2027_204",
+    "id": "2027_181",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2841,7 +2866,7 @@ export const preguntes2027 = [
     "explicacio": "Aquestes paraules agudes acabades en vocal duen accent tancat sobre la o: «botó», «cançó», «camió», «nació» i «excursió»."
   },
   {
-    "id": "2027_205",
+    "id": "2027_182",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2855,7 +2880,7 @@ export const preguntes2027 = [
     "explicacio": "Els adverbis acabats en «-ment» conserven l’accent de l’adjectiu: «fàcilment», «difícilment», «ràpidament» i «hàbilment». «Seriosament» no du accent."
   },
   {
-    "id": "2027_206",
+    "id": "2027_183",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2869,7 +2894,7 @@ export const preguntes2027 = [
     "explicacio": "La dièresi indica que la u es pronuncia en els grups «güe», «güi», «qüe» i «qüi». «Aigua» no en necessita."
   },
   {
-    "id": "2027_207",
+    "id": "2027_184",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2883,7 +2908,7 @@ export const preguntes2027 = [
     "explicacio": "«Raïm» i «peüc» duen dièresi perquè la vocal feble forma una síl·laba separada. «Rai», «peu» i «feina» contenen diftongs i no duen dièresi."
   },
   {
-    "id": "2027_208",
+    "id": "2027_185",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2897,7 +2922,7 @@ export const preguntes2027 = [
     "explicacio": "Duen dièresi «cafeïna», «conduïa», «Suïssa» i «països». «Duia» no en du perquè la combinació vocàlica forma diftong."
   },
   {
-    "id": "2027_209",
+    "id": "2027_186",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2911,7 +2936,7 @@ export const preguntes2027 = [
     "explicacio": "«Veïna» i «agraïa» duen dièresi. «Suís», «país» i «veí» duen accent perquè la vocal feble és tònica; quan ja hi ha accent, no s’hi posa dièresi."
   },
   {
-    "id": "2027_210",
+    "id": "2027_187",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2925,7 +2950,7 @@ export const preguntes2027 = [
     "explicacio": "No es posa dièresi en l’infinitiu ni en el gerundi dels verbs acabats en vocal + «-ir»: «agrair», «conduir», «traduir», «agraint» i «conduint»."
   },
   {
-    "id": "2027_211",
+    "id": "2027_188",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2939,7 +2964,7 @@ export const preguntes2027 = [
     "explicacio": "No es posa dièresi en el gerundi, el futur ni el condicional d’aquests verbs."
   },
   {
-    "id": "2027_212",
+    "id": "2027_189",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2953,7 +2978,7 @@ export const preguntes2027 = [
     "explicacio": "El condicional no du dièresi. Tampoc en duen els mots acabats en els sufixos «-isme» i «-ista»."
   },
   {
-    "id": "2027_213",
+    "id": "2027_190",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga és correcta. Indica-la.",
@@ -2967,7 +2992,7 @@ export const preguntes2027 = [
     "explicacio": "No s’escriu dièresi quan la i o la u apareix després d’un prefix acabat en vocal: «antiinflamatori», «contraindicació», «autoinjectable» i «coincidència». En canvi, «reüll» sí que du dièresi."
   },
   {
-    "id": "2027_214",
+    "id": "2027_191",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -2981,7 +3006,7 @@ export const preguntes2027 = [
     "explicacio": "Boira, reina i cacau s’escriuen sense dièresi ni accent."
   },
   {
-    "id": "2027_215",
+    "id": "2027_192",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -2995,7 +3020,7 @@ export const preguntes2027 = [
     "explicacio": "Iogurt, ianqui i iode són les grafies correctes."
   },
   {
-    "id": "2027_216",
+    "id": "2027_193",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3009,7 +3034,7 @@ export const preguntes2027 = [
     "explicacio": "Anatomia, tenia i acabaria no duen accent."
   },
   {
-    "id": "2027_217",
+    "id": "2027_194",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3023,7 +3048,7 @@ export const preguntes2027 = [
     "explicacio": "Cavaller, cotxe i muntanya mantenen els dígrafs corresponents."
   },
   {
-    "id": "2027_218",
+    "id": "2027_195",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3037,7 +3062,7 @@ export const preguntes2027 = [
     "explicacio": "Gerro, carbassa i aixella estan ben escrites."
   },
   {
-    "id": "2027_219",
+    "id": "2027_196",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3051,7 +3076,7 @@ export const preguntes2027 = [
     "explicacio": "Ambaixador, avantatge i avaria són les formes del bloc de vocalisme A/E."
   },
   {
-    "id": "2027_220",
+    "id": "2027_197",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3065,7 +3090,7 @@ export const preguntes2027 = [
     "explicacio": "Assemblea, assassí i avaluar són correctes."
   },
   {
-    "id": "2027_221",
+    "id": "2027_198",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3079,7 +3104,7 @@ export const preguntes2027 = [
     "explicacio": "Centímetre, ciclista i dentista presenten les vocals correctes."
   },
   {
-    "id": "2027_222",
+    "id": "2027_199",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3093,7 +3118,7 @@ export const preguntes2027 = [
     "explicacio": "Eficàcia, egoista i enyorança són normatives."
   },
   {
-    "id": "2027_223",
+    "id": "2027_200",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3107,7 +3132,7 @@ export const preguntes2027 = [
     "explicacio": "Espàrrec, estella i família són correctes."
   },
   {
-    "id": "2027_224",
+    "id": "2027_201",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3121,7 +3146,7 @@ export const preguntes2027 = [
     "explicacio": "Meravella, monestir i ovella són les formes correctes."
   },
   {
-    "id": "2027_225",
+    "id": "2027_202",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3135,7 +3160,7 @@ export const preguntes2027 = [
     "explicacio": "Avorrir-se, botifarra i bufetada presenten el vocalisme correcte."
   },
   {
-    "id": "2027_226",
+    "id": "2027_203",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3149,7 +3174,7 @@ export const preguntes2027 = [
     "explicacio": "Capità, cançó i fabricà duen l’accent normatiu."
   },
   {
-    "id": "2027_227",
+    "id": "2027_204",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3163,7 +3188,7 @@ export const preguntes2027 = [
     "explicacio": "Cafè, francès i comitè duen accent greu."
   },
   {
-    "id": "2027_228",
+    "id": "2027_205",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3177,7 +3202,7 @@ export const preguntes2027 = [
     "explicacio": "Vuitè, cantaré i botó presenten els accents correctes."
   },
   {
-    "id": "2027_229",
+    "id": "2027_206",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3191,7 +3216,7 @@ export const preguntes2027 = [
     "explicacio": "Útil, telèfon i quilòmetre duen els accents normatius."
   },
   {
-    "id": "2027_230",
+    "id": "2027_207",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3205,7 +3230,7 @@ export const preguntes2027 = [
     "explicacio": "Bústia, crisàlide i símptoma són formes correctes."
   },
   {
-    "id": "2027_231",
+    "id": "2027_208",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3219,7 +3244,7 @@ export const preguntes2027 = [
     "explicacio": "Títol, capítol i turó estan ben accentuats."
   },
   {
-    "id": "2027_232",
+    "id": "2027_209",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3233,7 +3258,7 @@ export const preguntes2027 = [
     "explicacio": "Veïna, raïm i heroïna duen dièresi."
   },
   {
-    "id": "2027_233",
+    "id": "2027_210",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3247,7 +3272,7 @@ export const preguntes2027 = [
     "explicacio": "Agraïm i agraïa duen dièresi; agrairé no en du."
   },
   {
-    "id": "2027_234",
+    "id": "2027_211",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3261,7 +3286,7 @@ export const preguntes2027 = [
     "explicacio": "Eficàcia, enyorança i espàrrec presenten les grafies correctes."
   },
   {
-    "id": "2027_235",
+    "id": "2027_212",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3275,7 +3300,7 @@ export const preguntes2027 = [
     "explicacio": "Centímetre, bústia i superfície duen correctament l’accent."
   },
   {
-    "id": "2027_236",
+    "id": "2027_213",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3289,7 +3314,7 @@ export const preguntes2027 = [
     "explicacio": "Cafè, vuitè i francès duen accent greu."
   },
   {
-    "id": "2027_237",
+    "id": "2027_214",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3303,7 +3328,7 @@ export const preguntes2027 = [
     "explicacio": "Telèfon, memòria i quilòmetre són les formes normatives."
   },
   {
-    "id": "2027_238",
+    "id": "2027_215",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3317,7 +3342,7 @@ export const preguntes2027 = [
     "explicacio": "Comitè, cantaré i útil duen els accents correctes."
   },
   {
-    "id": "2027_239",
+    "id": "2027_216",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3331,7 +3356,7 @@ export const preguntes2027 = [
     "explicacio": "Alumne, enveja i compadir presenten correctament m i n."
   },
   {
-    "id": "2027_240",
+    "id": "2027_217",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Una de les opcions conté tres formes correctament escrites. Indica quina és.",
@@ -3345,7 +3370,7 @@ export const preguntes2027 = [
     "explicacio": "Inflar, injecció i jutge són correctes."
   },
   {
-    "id": "2027_241",
+    "id": "2027_218",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només en un d'aquests conjunts tots els mots tenen el significat correcte entre parèntesis. Quin és?",
@@ -3359,7 +3384,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 15 (accents diacrítics): més (quantitatiu) / mes (període de l'any); sé (verb saber) / se (pronom reflexiu); són (verb ser) / son (possessiu)."
   },
   {
-    "id": "2027_242",
+    "id": "2027_219",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només en un d'aquests conjunts els dos mots s'associen correctament amb el seu significat. Quin és?",
@@ -3373,7 +3398,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari i activitat 5 de Les lletres B/V (Bloc 2): He comprat una baca per al cotxe. La vaca és la femella adulta del bou. M'han posat una bena al canell; no té sang a les venes."
   },
   {
-    "id": "2027_243",
+    "id": "2027_220",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només en un d'aquests conjunts tots els mots tenen el significat correcte entre parèntesis. Quin és?",
@@ -3387,7 +3412,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 15 (accents diacrítics): pèl (vellositat) / pel (contracció); sòl (el terra) / sol (astre); mà (part del cos) / ma (possessiu)."
   },
   {
-    "id": "2027_244",
+    "id": "2027_221",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només un conjunt és correcte. Indica'l.",
@@ -3401,7 +3426,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 15 (accents diacrítics): déu (divinitat) / deu (número; font, verb deure); és (verb ser) / es (pronom)."
   },
   {
-    "id": "2027_245",
+    "id": "2027_222",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga conté exclusivament mots que conserven l'accent diacrític en plural:",
@@ -3415,7 +3440,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 16: conserven l'accent en plural béns, déus, pèls, quès, sís, sòls (però no mans, mons)."
   },
   {
-    "id": "2027_246",
+    "id": "2027_223",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només un conjunt és correcte. Indica'l.",
@@ -3429,7 +3454,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 15 (accents diacrítics): sé (verb saber) / se (pronom); sí (afirmació, pronom) / si (conjunció)."
   },
   {
-    "id": "2027_247",
+    "id": "2027_224",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga conté exclusivament mots amb essa sonora escrita amb s després de consonant (excepcions de la regla de la z):",
@@ -3443,7 +3468,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 25 (la essa sonora): després de consonant s'escriu z (donzella, pinzell), excepte en els compostos de -fons-, -dins-, -trans- (enfonsar, endinsar, trànsit)."
   },
   {
-    "id": "2027_248",
+    "id": "2027_225",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una afirmació sobre l'accentuació gràfica és correcta:",
@@ -3457,7 +3482,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 13 (normes d'accentuació): aguts amb les dotze terminacions; plans quan no hi acaben; esdrúixols sempre."
   },
   {
-    "id": "2027_249",
+    "id": "2027_226",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Quina és la seqüència correcta per completar la frase «Em vaig fer mal a la ___ dreta. Aquest ___ de març ha plogut molt. No ___ ___ vol dir aquesta paraula.»?",
@@ -3471,7 +3496,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 15 (accents diacrítics): mà (part del cos) / ma (possessiu); més (quantitatiu) / mes (període de l'any); sé (verb saber) / se (pronom); què (interrogatiu) / que (relatiu àton, conjunció)."
   },
   {
-    "id": "2027_250",
+    "id": "2027_227",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una afirmació sobre els compostos de mots amb accent diacrític és correcta:",
@@ -3485,7 +3510,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 16: els compostos i derivats s'escriuen sense diacrític (adeu, pregadeu, rodamon), però es conserva quan s'escriuen amb guionet: déu-vos-guard, mà-llarg."
   },
   {
-    "id": "2027_251",
+    "id": "2027_228",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una afirmació sobre la dièresi és correcta:",
@@ -3499,7 +3524,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 16 (la dièresi): a) pronunciar la u de que, qui, gue, gui (aigües, qüestió, pingüí; però aigua, qualitat); b) senyalar que i/u no formen diftong (raïm, coïdres, peüc, cafeïna, conduïa)."
   },
   {
-    "id": "2027_252",
+    "id": "2027_229",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga associa correctament cada mot amb el motiu de la seva b o la seva v:",
@@ -3513,7 +3538,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 20 (les lletres b/v): b davant l/r (arbre, problema); b que alterna amb p (sap – saber); v en l'imperfet de la 1a conjugació (cantava); v que alterna amb u (viure – vivia, neu – nevada)."
   },
   {
-    "id": "2027_253",
+    "id": "2027_230",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Quina és la seqüència correcta per completar les frases «Tinc set, vull ___ alguna cosa. M'he fet mal al canell i m'hi han posat una ___. Aquest ocell ___ molt alt. La ___ és la femella adulta del bou.»?",
@@ -3527,7 +3552,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Ortografia, activitat 5 (b/v), amb les parelles de la p. 22: beure/veure, bena/vena, vola/bola, baca/vaca."
   },
   {
-    "id": "2027_254",
+    "id": "2027_231",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga associa correctament cada mot amb el seu pseudoderivat culte:",
@@ -3541,7 +3566,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 20 (pseudoderivats): avortar – aborció/abortiu, cervell – cerebral, deure – dèbit, moure – mòbil/automòbil."
   },
   {
-    "id": "2027_255",
+    "id": "2027_232",
     "convocatoria": "2027",
     "categoria": "Ortografia",
     "enunciat": "Només una tirallonga conté exclusivament mots amb essa sonora que sovint es pronuncien erròniament com a sorda:",
@@ -3555,7 +3580,595 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Ortografia, p. 25: essa sonora que no s'ha de pronunciar sorda: Alzira, Àsia, Manises, Cèsar, Eusebi, entusiasme; abadessa, comtessa, discussió porten essa sorda (ss)."
   },
   {
+    "id": "2027_233",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "conduiries · exprés · què",
+      "B": "tortora · talòs · témer",
+      "C": "conduïr · exàmens · alfil"
+    },
+    "resposta": "A",
+    "respostaText": "conduiries · exprés · què",
+    "explicacio": "Distractors corregits: tortora → tórtora; conduïr → conduir"
+  },
+  {
+    "id": "2027_234",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "cabina · ximpanze · panteisme",
+      "B": "bèstia · traduint · porter",
+      "C": "unic · física · cicloidal"
+    },
+    "resposta": "B",
+    "respostaText": "bèstia · traduint · porter",
+    "explicacio": "Distractors corregits: ximpanze → ximpanzé; unic → únic"
+  },
+  {
+    "id": "2027_235",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "son · reméis · sòcia",
+      "B": "fossiu · éreu · que",
+      "C": "allò · morts · paisatge"
+    },
+    "resposta": "C",
+    "respostaText": "allò · morts · paisatge",
+    "explicacio": "Distractors corregits: reméis → remeis; fossiu → fóssiu"
+  },
+  {
+    "id": "2027_236",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "fórem · perquè · veuen",
+      "B": "sindria · sòlid · desmai",
+      "C": "pòlvora · difícilment · farmàcia"
+    },
+    "resposta": "A",
+    "respostaText": "fórem · perquè · veuen",
+    "explicacio": "Distractors corregits: sindria → síndria; pòlvora → pólvora"
+  },
+  {
+    "id": "2027_237",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "cantaveu · cançó · àlbum",
+      "B": "puré · préstec · ràpidament",
+      "C": "trapezoïdal · míssil · peroné"
+    },
+    "resposta": "B",
+    "respostaText": "puré · préstec · ràpidament",
+    "explicacio": "Distractors corregits: cantaveu → cantàveu; trapezoïdal → trapezoidal"
+  },
+  {
+    "id": "2027_238",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "bòlid · agraïré · monòton",
+      "B": "medul·la · genials · celebres",
+      "C": "caiguda · cristià · ressò"
+    },
+    "resposta": "C",
+    "respostaText": "caiguda · cristià · ressò",
+    "explicacio": "Distractors corregits: bolid → bòlid; celebres → cèlebres"
+  },
+  {
+    "id": "2027_239",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "príncep · gairebé · terreny",
+      "B": "peuc · camins · organismes",
+      "C": "seriosament · oncle · boto"
+    },
+    "resposta": "A",
+    "respostaText": "príncep · gairebé · terreny",
+    "explicacio": "Distractors corregits: peuc → peüc; boto → botó"
+  },
+  {
+    "id": "2027_240",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "portavem · centímetre · figures",
+      "B": "baixaran · cardíac · sòls",
+      "C": "socol · olimpíada · llum"
+    },
+    "resposta": "B",
+    "respostaText": "baixaran · cardíac · sòls",
+    "explicacio": "Distractors corregits: portavem → portàvem; socol → sòcol"
+  },
+  {
+    "id": "2027_241",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "ventat · depen · sosté",
+      "B": "aigues · feréstec · congrés",
+      "C": "menyspreu · còpia · finestra"
+    },
+    "resposta": "C",
+    "respostaText": "menyspreu · còpia · finestra",
+    "explicacio": "Distractors corregits: depen → depèn; aigues → aigües"
+  },
+  {
+    "id": "2027_242",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "pòdium · cristians · esprémer",
+      "B": "nervios · veritat · pseudònim",
+      "C": "util · veïns · dòmino"
+    },
+    "resposta": "A",
+    "respostaText": "pòdium · cristians · esprémer",
+    "explicacio": "Distractors corregits: nervios → nerviós; util → útil"
+  },
+  {
+    "id": "2027_243",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "convé · talús · agraïria",
+      "B": "pagar · abecé · ferits",
+      "C": "fàbrica · ningu · informàtica"
+    },
+    "resposta": "B",
+    "respostaText": "pagar · abecé · ferits",
+    "explicacio": "Distractors corregits: conve → convé; ningu → ningú"
+  },
+  {
+    "id": "2027_244",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "pesol · conduit · be",
+      "B": "retro · lluny · péixer",
+      "C": "marià · cotxe · cantaré"
+    },
+    "resposta": "C",
+    "respostaText": "marià · cotxe · cantaré",
+    "explicacio": "Distractors corregits: pesol → pèsol; retro → retrò"
+  },
+  {
+    "id": "2027_245",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "panteista · patria · tu",
+      "B": "nomes · estómac · mà",
+      "C": "també · aquàrium · ones"
+    },
+    "resposta": "C",
+    "respostaText": "també · aquàrium · ones",
+    "explicacio": "Distractors corregits: patria → pàtria; nomes → només"
+  },
+  {
+    "id": "2027_246",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "gimnastica · cap · furóncol",
+      "B": "ronec · pi · diòptria",
+      "C": "pèrdua · déu · història"
+    },
+    "resposta": "C",
+    "respostaText": "pèrdua · déu · història",
+    "explicacio": "Distractors corregits: gimnastica → gimnàstica; ronec → rònec"
+  },
+  {
+    "id": "2027_247",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "musulmans · clixé · rastre",
+      "B": "formula · són · traduirà",
+      "C": "atmòsfera · vaixell · reixa"
+    },
+    "resposta": "A",
+    "respostaText": "musulmans · clixé · rastre",
+    "explicacio": "Distractors corregits: formula → fórmula; atmòsfera → atmosfera"
+  },
+  {
+    "id": "2027_248",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "créixer · exclós · bé",
+      "B": "egoisme · bústia · absència",
+      "C": "esten · jaqué · termòstat"
+    },
+    "resposta": "B",
+    "respostaText": "egoisme · bústia · absència",
+    "explicacio": "Distractors corregits: creixer → créixer; esten → estén"
+  },
+  {
+    "id": "2027_249",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "nacio · freqüent · paciència",
+      "B": "coincidencia · cafè · antiinflamatori",
+      "C": "eslògan · països · fugisser"
+    },
+    "resposta": "C",
+    "respostaText": "eslògan · països · fugisser",
+    "explicacio": "Distractors corregits: nacio → nació; coincidencia → coincidència"
+  },
+  {
+    "id": "2027_250",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "través · braços · orígens",
+      "B": "fossim · es · monstres",
+      "C": "olors · mar · harmonium"
+    },
+    "resposta": "A",
+    "respostaText": "través · braços · orígens",
+    "explicacio": "Distractors corregits: fossim → fóssim; harmonium → harmònium"
+  },
+  {
+    "id": "2027_251",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "esglèsia · pingüí · portés",
+      "B": "quilòmetre · termòmetre · senyal",
+      "C": "tindre · sé · sortíem"
+    },
+    "resposta": "B",
+    "respostaText": "quilòmetre · termòmetre · senyal",
+    "explicacio": "Distractors corregits: esglesia → església; tindre → tindré"
+  },
+  {
+    "id": "2027_252",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "espantada · egoista · ultims",
+      "B": "reptil · cossos · passat",
+      "C": "vostè · pèls · col·legi"
+    },
+    "resposta": "C",
+    "respostaText": "vostè · pèls · col·legi",
+    "explicacio": "Distractors corregits: ultims → últims; reptil → rèptil"
+  },
+  {
+    "id": "2027_253",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "cafeina · grenouille · interès",
+      "B": "pèl · Júlia · quocient",
+      "C": "conversacio · avís · geni"
+    },
+    "resposta": "B",
+    "respostaText": "pèl · Júlia · quocient",
+    "explicacio": "Distractors corregits: cafeina → cafeïna; conversacio → conversació"
+  },
+  {
+    "id": "2027_254",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "reclos · xassís · inclòs",
+      "B": "capita · pròxim · amoníac",
+      "C": "catòlic · ramon · camí"
+    },
+    "resposta": "C",
+    "respostaText": "catòlic · ramon · camí",
+    "explicacio": "Distractors corregits: reclos → reclòs; capita → capità"
+  },
+  {
+    "id": "2027_255",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "calfred · semblants · ciència",
+      "B": "conduiras · xinès · qüestió",
+      "C": "camions · si · romboïdal"
+    },
+    "resposta": "A",
+    "respostaText": "calfred · semblants · ciència",
+    "explicacio": "Distractors corregits: conduiras → conduiràs; romboïdal → romboidal"
+  },
+  {
     "id": "2027_256",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "quinque · néixer · blavós",
+      "B": "elèctric · cérvol · agraint",
+      "C": "quimic · calorós · pronunciïn"
+    },
+    "resposta": "B",
+    "respostaText": "elèctric · cérvol · agraint",
+    "explicacio": "Distractors corregits: quinque → quinqué; quimic → químic"
+  },
+  {
+    "id": "2027_257",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "conduint · bens · després",
+      "B": "malbe · córrer · té",
+      "C": "vós · paret · tèxtil"
+    },
+    "resposta": "C",
+    "respostaText": "vós · paret · tèxtil",
+    "explicacio": "Distractors corregits: bens → béns; malbe → malbé"
+  },
+  {
+    "id": "2027_258",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "botanica · ràdio · país",
+      "B": "dipòsit · consomé · juliol",
+      "C": "eczema · baptiste · veïna"
+    },
+    "resposta": "B",
+    "respostaText": "dipòsit · consomé · juliol",
+    "explicacio": "Distractors corregits: botanica → botànica; eczema → èczema"
+  },
+  {
+    "id": "2027_259",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "regne · assalt · terròs",
+      "B": "etcetera · portàveu · fluor",
+      "C": "estudio · sereu · foreu"
+    },
+    "resposta": "A",
+    "respostaText": "regne · assalt · terròs",
+    "explicacio": "Distractors corregits: etcetera → etcètera; foreu → fóreu"
+  },
+  {
+    "id": "2027_260",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "turo · futbol · rebutjaran",
+      "B": "més · arròs · pneumònia",
+      "C": "gracies · ambició · beure"
+    },
+    "resposta": "B",
+    "respostaText": "més · arròs · pneumònia",
+    "explicacio": "Distractors corregits: turo → turó; gracies → gràcies"
+  },
+  {
+    "id": "2027_261",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "espos · xemeneia · francès",
+      "B": "òptica · prové · quatre",
+      "C": "agraia · dèbil · infern"
+    },
+    "resposta": "B",
+    "respostaText": "òptica · prové · quatre",
+    "explicacio": "Distractors corregits: espos → espòs; agraia → agraïa"
+  },
+  {
+    "id": "2027_262",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "encen · braç · excursió",
+      "B": "descobreixen · exit · plàtan",
+      "C": "jesuïta · època · érem"
+    },
+    "resposta": "C",
+    "respostaText": "jesuïta · època · érem",
+    "explicacio": "Distractors corregits: encen → encén; exit → èxit"
+  },
+  {
+    "id": "2027_263",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "raïm · rebò · saïd",
+      "B": "xiscla · dema · tómbola",
+      "C": "debo · pingüí · carles"
+    },
+    "resposta": "A",
+    "respostaText": "raïm · rebò · saïd",
+    "explicacio": "Distractors corregits: dema → demà; debo → debò"
+  },
+  {
+    "id": "2027_264",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "egoïsme · préstec · volgués",
+      "B": "conversació · únic · traduir",
+      "C": "tendrè · pardals · Màrius"
+    },
+    "resposta": "B",
+    "respostaText": "conversació · únic · traduir",
+    "explicacio": "Distractors corregits: egoïsme → egoisme; tindre → tindré"
+  },
+  {
+    "id": "2027_265",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "pogue · màniga · examen",
+      "B": "republíca · cadira · però",
+      "C": "hàbilment · condemnat · pardals"
+    },
+    "resposta": "C",
+    "respostaText": "hàbilment · condemnat · pardals",
+    "explicacio": "Distractors corregits: pogue → pogué; republica → república"
+  },
+  {
+    "id": "2027_266",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "memoria · contraindicació · parleu",
+      "B": "contè · aguts · pretén",
+      "C": "semiindiferència · canvis · segle"
+    },
+    "resposta": "C",
+    "respostaText": "semiindiferència · canvis · segle",
+    "explicacio": "Distractors corregits: memoria → memòria; conte → conté"
+  },
+  {
+    "id": "2027_267",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "secretària · és · accés",
+      "B": "fabrica · suíssa · ús",
+      "C": "pel·licula · Joanot · dia"
+    },
+    "resposta": "A",
+    "respostaText": "secretària · és · accés",
+    "explicacio": "Distractors corregits: suissa → suïssa; pel·licula → pel·lícula"
+  },
+  {
+    "id": "2027_268",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "fantasmes · Xerès · déus",
+      "B": "jean · justicia · Elies",
+      "C": "sol · digué · món"
+    },
+    "resposta": "A",
+    "respostaText": "fantasmes · Xerès · déus",
+    "explicacio": "Distractors corregits: justicia → justícia; sol → sòl"
+  },
+  {
+    "id": "2027_269",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "facilment · fé · llengües",
+      "B": "Núria · te · espès",
+      "C": "matalás · impietat · vegetals"
+    },
+    "resposta": "B",
+    "respostaText": "Núria · te · espès",
+    "explicacio": "Distractors corregits: facilment → fàcilment; matalás → matalàs"
+  },
+  {
+    "id": "2027_270",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "immoralitat · comitè · conduïa",
+      "B": "pirates · premer · música",
+      "C": "camió · Ferràn · préssec"
+    },
+    "resposta": "A",
+    "respostaText": "immoralitat · comitè · conduïa",
+    "explicacio": "Distractors corregits: premer → prémer; camio → camió"
+  },
+  {
+    "id": "2027_271",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "homes · Berlín · renegat",
+      "B": "diferéncia · traduiria · període",
+      "C": "escorpora · això · ràpid"
+    },
+    "resposta": "A",
+    "respostaText": "homes · Berlín · renegat",
+    "explicacio": "Distractors corregits: diferencia → diferència; escorpora → escórpora"
+  },
+  {
+    "id": "2027_272",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "França · entén · aigüera",
+      "B": "dificils · sa · govern",
+      "C": "esdruixols · autoinjectable · aigua"
+    },
+    "resposta": "A",
+    "respostaText": "França · entén · aigüera",
+    "explicacio": "Distractors corregits: dificils → difícils; esdruixols → esdrúixols"
+  },
+  {
+    "id": "2027_273",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "maquína · reconeix · blanca",
+      "B": "agrair · repòs · altivesa",
+      "C": "plans · algu · mòdul"
+    },
+    "resposta": "B",
+    "respostaText": "agrair · repòs · altivesa",
+    "explicacio": "Distractors corregits: maquina → màquina; algu → algú"
+  },
+  {
+    "id": "2027_274",
+    "convocatoria": "2027",
+    "categoria": "Ortografia",
+    "enunciat": "Quina sèrie està ben escrita?",
+    "opcions": {
+      "A": "fórmula · mèdul·la · colònia",
+      "B": "renegat · contè · obès",
+      "C": "déu · espès · magnetòfon"
+    },
+    "resposta": "C",
+    "respostaText": "déu · espès · magnetòfon",
+    "explicacio": "Distractors corregits: formula → fórmula; conte → conté"
+  },
+  {
+    "id": "2027_275",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Només en un d'aquests conjunts tots els verbs són transitius. Quin és?",
@@ -3569,7 +4182,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Sintaxi: l'oració simple. Transitius: escriure, protegir, barallar, trobar, recollir, portar. Intransitius: caminar, somriure, néixer, dormir."
   },
   {
-    "id": "2027_257",
+    "id": "2027_276",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quin d'aquests grups assigna correctament la funció de cada complement circumstancial?",
@@ -3583,7 +4196,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Sintaxi: el complement de règim verbal i els CC, activitat 1: amb rapidesa (CC manera), entre la petita arbreda (CC lloc), uns instants després (CC temps)."
   },
   {
-    "id": "2027_258",
+    "id": "2027_277",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "A l'oració «Però durant l'estiu la gent viatja més», quin és el sintagma nominal-subjecte?",
@@ -3597,7 +4210,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Sintaxi: l'oració, activitat 3: hi ha sintagma nominal-subjecte a «Però durant l'estiu la gent viatja més»."
   },
   {
-    "id": "2027_259",
+    "id": "2027_278",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Només en un d'aquests conjunts totes les partícules són conjuncions copulatives. Quin és?",
@@ -3611,7 +4224,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, l'oració coordinada (p. 115): copulatives: i, ni, no solament... sinó; distributives: ara... ara, adés... adés, qui... qui; disjuntives: o, o bé."
   },
   {
-    "id": "2027_260",
+    "id": "2027_279",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quins són els pronoms que substitueixen el complement indirecte de tercera persona?",
@@ -3625,7 +4238,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, el complement indirecte (p. 108): el CI de tercera persona és li (singular) i els (plural); no es fa distinció entre masculí i femení."
   },
   {
-    "id": "2027_261",
+    "id": "2027_280",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "A l'oració «Com que en Lluís arriba cansat, en Joan l'ajuda a pujar les maletes a l'habitació», quina és l'oració principal?",
@@ -3639,7 +4252,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, l'oració coordinada i l'oració subordinada (p. 115): «Com que en Lluís arriba cansat» és l'oració subordinada i la resta és la principal."
   },
   {
-    "id": "2027_262",
+    "id": "2027_281",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quin pronom relatiu indica un complement circumstancial de lloc?",
@@ -3653,7 +4266,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, les oracions de relatiu (p. 118): on indica CC de lloc (Van arribar al banc on els esperava el seu pare); qui es refereix a persones."
   },
   {
-    "id": "2027_263",
+    "id": "2027_282",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "A «Hem vist el noi que ens va dur el paquet ahir», el mot que és un",
@@ -3667,7 +4280,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, les oracions de relatiu (p. 118): que substitueix el noi i introdueix una oració de complement del nom; per això és un pronom relatiu i no una conjunció."
   },
   {
-    "id": "2027_264",
+    "id": "2027_283",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Només en un d'aquests conjunts totes les paraules són preposicions àtones. Quin és?",
@@ -3681,7 +4294,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, les preposicions i les conjuncions (p. 122): preposicions àtones a, amb, en, de, per; però i i són conjuncions."
   },
   {
-    "id": "2027_265",
+    "id": "2027_284",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Les oracions juxtaposades són les que van unides",
@@ -3695,7 +4308,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, l'oració coordinada (p. 115): les oracions juxtaposades són les que van unides per una coma o un punt."
   },
   {
-    "id": "2027_266",
+    "id": "2027_285",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina preposició introdueix els complements circumstancials de companyia, d'instrument i de manera?",
@@ -3709,7 +4322,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, les preposicions i les conjuncions (p. 122): amb introdueix complements circumstancials de manera, instrument i companyia; en introdueix els de lloc."
   },
   {
-    "id": "2027_267",
+    "id": "2027_286",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Només en un d'aquests conjunts totes les partícules són conjuncions disjuntives. Quin és?",
@@ -3723,7 +4336,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, l'oració coordinada (p. 115): disjuntives: o, o bé; copulatives: i, ni."
   },
   {
-    "id": "2027_268",
+    "id": "2027_287",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "A l'oració «En Pere i l'Anna surten junts», què es coordina?",
@@ -3737,7 +4350,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, l'oració coordinada (p. 115): podem coordinar dos o més subjectes (En Pere i l'Anna surten junts), dos complements nominals (Era un paper bo i barat) o dues oracions (Fa fred i està a punt de nevar)."
   },
   {
-    "id": "2027_269",
+    "id": "2027_288",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "A «La bicicleta amb què va guanyar ha estat subhastada», el pronom relatiu què va precedit d'",
@@ -3751,7 +4364,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, les oracions de relatiu (p. 118): prep. + què (La casa en què ens trobem; La bicicleta amb què va guanyar)."
   },
   {
-    "id": "2027_270",
+    "id": "2027_289",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "El complement directe, normalment, s'uneix al verb",
@@ -3765,7 +4378,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, els complements directe i indirecte (p. 108): el complement directe no s'uneix normalment amb el verb per cap preposició."
   },
   {
-    "id": "2027_271",
+    "id": "2027_290",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Digues quina funció fan els elements entre claudàtors del text següent segons l'ordre en què apareixen. «Estava a punt de pujar al seu cavall blanc quan va veure [en Tinoc] i va dir-[li] ben alt: —Tinoc, canvia't [la roba] de seguida. Don Llop va acostar-se al noi i [li] va posar [la mà] al pit.»",
@@ -3779,7 +4392,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Sintaxi: els complements directe i indirecte, activitat 1: en Tinoc (CD), li (CI), la roba (CD), li (CI), la mà (CD)."
   },
   {
-    "id": "2027_272",
+    "id": "2027_291",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Digues quina funció fan els pronoms entre claudàtors del text següent segons l'ordre en què apareixen. «[Em] van oferir cinquanta mil pessetes. No hi havia cap perill, va dir. Sabia que necessitava els diners. Tota la vida [n']he necessitats. Perquè no [el] vam matar. Podeu preguntar-[ho] al metge. Ell [us] ho dirà.»",
@@ -3793,7 +4406,7 @@ export const preguntes2027 = [
     "explicacio": "Solucionari, Bloc 2, Sintaxi: els complements directe i indirecte, activitat 5: em (CI), n' (CD), el (CD), ho (CD), us (CI)."
   },
   {
-    "id": "2027_273",
+    "id": "2027_292",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "A l'oració «No m'adonava del que havia fet fins que vaig ser fora», el sintagma «del que havia fet» fa de",
@@ -3807,7 +4420,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, el complement de règim verbal i els CC (p. 114): adonar-se exigeix la preposició de i el complement que introdueix és un complement de règim verbal."
   },
   {
-    "id": "2027_274",
+    "id": "2027_293",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Només una de les tres opcions es pot resoldre posant les preposicions en l'ordre següent: A / AMB / EN.",
@@ -3821,7 +4434,7 @@ export const preguntes2027 = [
     "explicacio": "Castellnou B2, Bloc 2, Sintaxi, les preposicions i les conjuncions (pp. 122-123): a introdueix el CI (Envieu això a tots els clients); amb la manera (Ho heu de fer amb molt de tacte); en el lloc (Treballa en una caixa)."
   },
   {
-    "id": "2027_275",
+    "id": "2027_294",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat fa de subjecte en totes tres oracions?",
@@ -3835,7 +4448,7 @@ export const preguntes2027 = [
     "explicacio": "Els alumnes, la situació i aquests llibres concorden amb el verb i fan de subjecte."
   },
   {
-    "id": "2027_276",
+    "id": "2027_295",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el subjecte està elidit en totes tres oracions?",
@@ -3849,7 +4462,7 @@ export const preguntes2027 = [
     "explicacio": "Els verbs permeten recuperar els subjectes elidits nosaltres, vosaltres i vosaltres."
   },
   {
-    "id": "2027_277",
+    "id": "2027_296",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie totes les oracions són impersonals?",
@@ -3863,7 +4476,7 @@ export const preguntes2027 = [
     "explicacio": "Plou és meteorològica; haver-hi i fer amb valor atmosfèric o temporal formen oracions impersonals."
   },
   {
-    "id": "2027_278",
+    "id": "2027_297",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement directe en totes tres oracions?",
@@ -3877,7 +4490,7 @@ export const preguntes2027 = [
     "explicacio": "Els segments completen directament verbs transitius i es poden substituir per el, la, els o les."
   },
   {
-    "id": "2027_279",
+    "id": "2027_298",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement indirecte en totes tres oracions?",
@@ -3891,7 +4504,7 @@ export const preguntes2027 = [
     "explicacio": "Als alumnes, a la mestra i als pares són complements indirectes; es poden substituir per els, li i els, respectivament."
   },
   {
-    "id": "2027_280",
+    "id": "2027_299",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement de règim verbal en totes tres oracions?",
@@ -3905,7 +4518,7 @@ export const preguntes2027 = [
     "explicacio": "Parlar de, confiar en i acostumar-se a exigeixen una preposició determinada."
   },
   {
-    "id": "2027_281",
+    "id": "2027_300",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement predicatiu en totes tres oracions?",
@@ -3919,7 +4532,7 @@ export const preguntes2027 = [
     "explicacio": "Els adjectius complementen el verb i alhora concorden amb el subjecte o amb el complement directe."
   },
   {
-    "id": "2027_282",
+    "id": "2027_301",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement circumstancial de lloc en totes tres oracions?",
@@ -3933,7 +4546,7 @@ export const preguntes2027 = [
     "explicacio": "Els tres segments indiquen el lloc on es desenvolupa l’acció."
   },
   {
-    "id": "2027_283",
+    "id": "2027_302",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement circumstancial de temps en totes tres oracions?",
@@ -3947,7 +4560,7 @@ export const preguntes2027 = [
     "explicacio": "Demà, al matí i la setmana passada situen temporalment l’acció."
   },
   {
-    "id": "2027_284",
+    "id": "2027_303",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement circumstancial de manera en totes tres oracions?",
@@ -3961,7 +4574,7 @@ export const preguntes2027 = [
     "explicacio": "Amb cura, fàcilment i de pressa indiquen la manera com es fa l’acció."
   },
   {
-    "id": "2027_285",
+    "id": "2027_304",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "En quina sèrie el segment destacat és complement circumstancial de causa en totes tres oracions?",
@@ -3975,7 +4588,7 @@ export const preguntes2027 = [
     "explicacio": "Els segments expressen la causa de l’acció o de l’estat."
   },
   {
-    "id": "2027_286",
+    "id": "2027_305",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie conté tres oracions predicatives?",
@@ -3989,7 +4602,7 @@ export const preguntes2027 = [
     "explicacio": "Tenir, estudiar i explicar són verbs predicatius amb significat lèxic ple."
   },
   {
-    "id": "2027_287",
+    "id": "2027_306",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie conté tres oracions transitives?",
@@ -4003,7 +4616,7 @@ export const preguntes2027 = [
     "explicacio": "Comprar, visitar i escoltar són verbs transitius i duen complement directe."
   },
   {
-    "id": "2027_288",
+    "id": "2027_307",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie conté tres oracions amb verbs intransitius sense complement directe?",
@@ -4017,7 +4630,7 @@ export const preguntes2027 = [
     "explicacio": "Arribar, somriure i descansar no duen complement directe. Les oracions amb complement de règim no s’han triat per evitar una classificació massa àmplia d’intransitivitat."
   },
   {
-    "id": "2027_289",
+    "id": "2027_308",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie presenta concordança correcta amb el verb «haver-hi»?",
@@ -4031,7 +4644,7 @@ export const preguntes2027 = [
     "explicacio": "En l’ús impersonal d’haver-hi, el verb es manté en singular: hi ha, hi havia, hi haurà."
   },
   {
-    "id": "2027_290",
+    "id": "2027_309",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie identifica correctament la funció del segment destacat?",
@@ -4045,7 +4658,7 @@ export const preguntes2027 = [
     "explicacio": "Els llibres és CD; als alumnes, CI; de literatura, complement de règim verbal."
   },
   {
-    "id": "2027_291",
+    "id": "2027_310",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie identifica correctament la funció del segment destacat?",
@@ -4059,7 +4672,7 @@ export const preguntes2027 = [
     "explicacio": "Antiga és atribut; cansats és predicatiu; a Palma és complement circumstancial de lloc."
   },
   {
-    "id": "2027_292",
+    "id": "2027_311",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie conté tres subjectes posposats al verb?",
@@ -4073,7 +4686,7 @@ export const preguntes2027 = [
     "explicacio": "Els alumnes, aquests llibres i la mestra són subjectes situats darrere el verb."
   },
   {
-    "id": "2027_293",
+    "id": "2027_312",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie conté tres predicats nominals?",
@@ -4087,7 +4700,7 @@ export const preguntes2027 = [
     "explicacio": "Els predicats amb ser, semblar i estar més atribut són predicats nominals."
   },
   {
-    "id": "2027_294",
+    "id": "2027_313",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie substitueix correctament els complements indirectes destacats?",
@@ -4101,7 +4714,7 @@ export const preguntes2027 = [
     "explicacio": "El complement indirecte singular se substitueix per li i el plural per els."
   },
   {
-    "id": "2027_295",
+    "id": "2027_314",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie substitueix correctament els complements de règim?",
@@ -4115,7 +4728,7 @@ export const preguntes2027 = [
     "explicacio": "En substitueix complements introduïts per de; hi substitueix complements introduïts per altres preposicions."
   },
   {
-    "id": "2027_296",
+    "id": "2027_315",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie substitueix correctament els complements circumstancials de lloc?",
@@ -4129,7 +4742,7 @@ export const preguntes2027 = [
     "explicacio": "Hi substitueix llocs introduïts per preposicions diferents de de; en substitueix complements introduïts per de."
   },
   {
-    "id": "2027_297",
+    "id": "2027_316",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie substitueix correctament complements quantitatius o indefinits?",
@@ -4143,7 +4756,7 @@ export const preguntes2027 = [
     "explicacio": "Quan el complement directe és quantitatiu o indefinit, se’n substitueix el nucli per en i es manté el quantitatiu."
   },
   {
-    "id": "2027_298",
+    "id": "2027_317",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie conté tres pronoms relatius correctament emprats?",
@@ -4157,7 +4770,7 @@ export const preguntes2027 = [
     "explicacio": "On introdueix un lloc; de la qual manté la preposició exigida; que pot funcionar com a complement directe sense preposició."
   },
   {
-    "id": "2027_299",
+    "id": "2027_318",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie usa correctament «que» com a pronom relatiu?",
@@ -4171,7 +4784,7 @@ export const preguntes2027 = [
     "explicacio": "El relatiu àton que és correcte sense preposició com a subjecte o complement directe."
   },
   {
-    "id": "2027_300",
+    "id": "2027_319",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie evita la duplicació innecessària del pronom relatiu amb un pronom feble?",
@@ -4185,7 +4798,7 @@ export const preguntes2027 = [
     "explicacio": "El relatiu ja exerceix la funció sintàctica i no s’ha de repetir amb en, hi, el o un altre pronom feble."
   },
   {
-    "id": "2027_301",
+    "id": "2027_320",
     "convocatoria": "2027",
     "categoria": "Sintaxi",
     "enunciat": "Quina sèrie presenta correlació verbal correcta?",
@@ -4199,7 +4812,7 @@ export const preguntes2027 = [
     "explicacio": "La condició real usa present i futur; la hipotètica, imperfet de subjuntiu i condicional; la irreal passada, plusquamperfet de subjuntiu i condicional perfet."
   },
   {
-    "id": "2027_302",
+    "id": "2027_321",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "La variació lingüística que estudia com evoluciona una llengua al llarg de la seva història s'anomena",
@@ -4213,7 +4826,7 @@ export const preguntes2027 = [
     "explicacio": "La variació diacrònica estudia els canvis que experimenta una llengua al llarg del temps."
   },
   {
-    "id": "2027_303",
+    "id": "2027_322",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "La variació geogràfica o dialectal s'anomena",
@@ -4227,7 +4840,7 @@ export const preguntes2027 = [
     "explicacio": "La variació diatòpica descriu les diferències lingüístiques relacionades amb el territori o la procedència geogràfica."
   },
   {
-    "id": "2027_304",
+    "id": "2027_323",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "La variació segons el grup social que utilitza la llengua (joves, gent gran, nivell cultural...) s'anomena",
@@ -4241,7 +4854,7 @@ export const preguntes2027 = [
     "explicacio": "La variació diastràtica depèn del grup social, l’edat, la professió o el nivell cultural dels parlants."
   },
   {
-    "id": "2027_305",
+    "id": "2027_324",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "La variació segons la situació comunicativa (més formal, menys formal...) s'anomena",
@@ -4255,7 +4868,7 @@ export const preguntes2027 = [
     "explicacio": "La variació diafàsica depèn de la situació comunicativa i determina l’ús d’un registre més formal o més informal."
   },
   {
-    "id": "2027_306",
+    "id": "2027_325",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina disciplina s'ocupa de la variació diacrònica?",
@@ -4269,7 +4882,7 @@ export const preguntes2027 = [
     "explicacio": "La història de la llengua estudia la variació diacrònica, és a dir, l’evolució lingüística al llarg del temps."
   },
   {
-    "id": "2027_307",
+    "id": "2027_326",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina disciplina s'ocupa de la variació geogràfica?",
@@ -4283,7 +4896,7 @@ export const preguntes2027 = [
     "explicacio": "La dialectologia estudia la variació geogràfica o diatòpica d’una llengua."
   },
   {
-    "id": "2027_308",
+    "id": "2027_327",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "De quines variacions s'ocupa la sociolingüística?",
@@ -4297,7 +4910,7 @@ export const preguntes2027 = [
     "explicacio": "La sociolingüística s’ocupa especialment de la variació diastràtica i de la variació diafàsica."
   },
   {
-    "id": "2027_309",
+    "id": "2027_328",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "La varietat estàndard del català",
@@ -4311,7 +4924,7 @@ export const preguntes2027 = [
     "explicacio": "L’estàndard no és un dialecte concret, sinó una varietat comuna que facilita la comunicació entre parlants de procedències diverses."
   },
   {
-    "id": "2027_310",
+    "id": "2027_329",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "La varietat estàndard s'utilitza sobretot",
@@ -4325,7 +4938,7 @@ export const preguntes2027 = [
     "explicacio": "La varietat estàndard s’utilitza sobretot en àmbits formals, com els mitjans de comunicació, l’ensenyament i la investigació."
   },
   {
-    "id": "2027_311",
+    "id": "2027_330",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Actualment, en el món acadèmic s'utilitza més la distinció entre",
@@ -4339,7 +4952,7 @@ export const preguntes2027 = [
     "explicacio": "En l’estudi dels usos lingüístics es prefereix parlar d’adequació al context, en lloc de limitar-se a correcte o incorrecte."
   },
   {
-    "id": "2027_312",
+    "id": "2027_331",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Els prejudicis lingüístics es donen",
@@ -4353,7 +4966,7 @@ export const preguntes2027 = [
     "explicacio": "Els prejudicis lingüístics també poden aparèixer entre parlants de varietats diferents d’una mateixa llengua."
   },
   {
-    "id": "2027_313",
+    "id": "2027_332",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Considerar que un dialecte representa més «la llengua» que un altre és",
@@ -4367,7 +4980,7 @@ export const preguntes2027 = [
     "explicacio": "Tots els dialectes són varietats legítimes d’una llengua; considerar-ne un de superior és un prejudici sense base científica."
   },
   {
-    "id": "2027_314",
+    "id": "2027_333",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Un text amb trets propis d'una època passada (com Curial e Güelfa) exemplifica sobretot",
@@ -4381,7 +4994,7 @@ export const preguntes2027 = [
     "explicacio": "Els trets propis d’una etapa antiga de la llengua, com els de Curial e Güelfa, exemplifiquen la variació diacrònica."
   },
   {
-    "id": "2027_315",
+    "id": "2027_334",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina variació estudia la dialectologia?",
@@ -4395,8 +5008,8 @@ export const preguntes2027 = [
     "explicacio": "La dialectologia estudia la variació diatòpica, és a dir, les diferències geogràfiques d’una llengua."
   },
   {
-    "id": "2027_316",
-    "convocatoria": "2027",
+    "id": "2026_011",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Què estudia exactament la sociolingüística?",
     "opcions": {
@@ -4409,8 +5022,8 @@ export const preguntes2027 = [
     "explicacio": "Estudia l'ús que els parlants fan d'una llengua i la relació amb la societat perquè es condicionen recíprocament."
   },
   {
-    "id": "2027_317",
-    "convocatoria": "2027",
+    "id": "2026_012",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "En què se centra la sociolingüística a diferència de la lingüística tradicional?",
     "opcions": {
@@ -4423,8 +5036,8 @@ export const preguntes2027 = [
     "explicacio": "La disciplina se centra en les persones que fan servir la llengua, les seues actituds i els seus prejudicis."
   },
   {
-    "id": "2027_318",
-    "convocatoria": "2027",
+    "id": "2026_013",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Pot la sociolingüística explicar el fet del canvi lingüístic?",
     "opcions": {
@@ -4437,8 +5050,8 @@ export const preguntes2027 = [
     "explicacio": "La sociolingüística pot abordar els canvis estructurals i assajar d'explicar el fet mateix del canvi."
   },
   {
-    "id": "2027_319",
-    "convocatoria": "2027",
+    "id": "2026_014",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Què és el monolingüisme social?",
     "opcions": {
@@ -4451,8 +5064,8 @@ export const preguntes2027 = [
     "explicacio": "Es produeix quan en el context d'una societat s'usa només una llengua com a moneda de canvi habitual."
   },
   {
-    "id": "2027_320",
-    "convocatoria": "2027",
+    "id": "2026_015",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Segons la sociolingüística moderna, el bilingüisme s'ha d'entendre com:",
     "opcions": {
@@ -4465,8 +5078,8 @@ export const preguntes2027 = [
     "explicacio": "La sociologia s'ocupa del bilingüisme com un element del conflicte entre cultures diverses."
   },
   {
-    "id": "2027_321",
-    "convocatoria": "2027",
+    "id": "2026_016",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "A què està absolutament lligada la noció de conflicte lingüístic?",
     "opcions": {
@@ -4479,8 +5092,8 @@ export const preguntes2027 = [
     "explicacio": "La noció de conflicte està absolutament lligada a la substitució o a la normalització lingüística."
   },
   {
-    "id": "2027_322",
-    "convocatoria": "2027",
+    "id": "2026_017",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "En què acaba desembocant finalment tot conflicte lingüístic?",
     "opcions": {
@@ -4493,8 +5106,8 @@ export const preguntes2027 = [
     "explicacio": "Qualsevol conflicte lingüístic acaba desembocant en una situació de monolingüisme."
   },
   {
-    "id": "2027_323",
-    "convocatoria": "2027",
+    "id": "2026_018",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "En una situació de diglòssia, quines funcions ocupa la llengua 'A' (alta)?",
     "opcions": {
@@ -4507,8 +5120,8 @@ export const preguntes2027 = [
     "explicacio": "La llengua A s'usa per a funcions formals com l'educació, la literatura o la religió."
   },
   {
-    "id": "2027_324",
-    "convocatoria": "2027",
+    "id": "2026_019",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Quin és el paper de la llengua 'B' (baixa) en la diglòssia?",
     "opcions": {
@@ -4521,8 +5134,8 @@ export const preguntes2027 = [
     "explicacio": "La llengua B s'utilitza per a funcions informals, temes familiars i comunicació íntima."
   },
   {
-    "id": "2027_325",
-    "convocatoria": "2027",
+    "id": "2026_020",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Quan es va aprovar la primera Llei de Normalització Lingüística a les Illes Balears?",
     "opcions": {
@@ -4535,8 +5148,8 @@ export const preguntes2027 = [
     "explicacio": "A les Illes Balears, la primera llei de normalització lingüística és d’abril de 1986."
   },
   {
-    "id": "2027_326",
-    "convocatoria": "2027",
+    "id": "2026_021",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "En una situació de diglòssia, quina sol ser la llengua autòctona o pròpia?",
     "opcions": {
@@ -4549,8 +5162,8 @@ export const preguntes2027 = [
     "explicacio": "En la diglòssia, la llengua B és habitualment l'autòctona."
   },
   {
-    "id": "2027_327",
-    "convocatoria": "2027",
+    "id": "2026_022",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Què passa amb la llengua pròpia quan es produeix un conflicte lingüístic?",
     "opcions": {
@@ -4563,8 +5176,8 @@ export const preguntes2027 = [
     "explicacio": "La llengua pròpia esdevé dominada i minoritzada quan una llengua forana ocupa els seus àmbits."
   },
   {
-    "id": "2027_328",
-    "convocatoria": "2027",
+    "id": "2026_023",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Què és la interposició lingüística respecte a la llengua pròpia?",
     "opcions": {
@@ -4577,8 +5190,8 @@ export const preguntes2027 = [
     "explicacio": "És la situació en què l'idioma dominant actua com a filtre o mediatitzador amb la resta de la humanitat."
   },
   {
-    "id": "2027_329",
-    "convocatoria": "2027",
+    "id": "2026_024",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Per què els parlants d'una llengua pròpia se veuen forçats al bilingüisme?",
     "opcions": {
@@ -4591,8 +5204,8 @@ export const preguntes2027 = [
     "explicacio": "Se veuen forçats al bilingüisme perquè la llengua pròpia és insuficient per satisfer les necessitats comunicatives."
   },
   {
-    "id": "2027_330",
-    "convocatoria": "2027",
+    "id": "2026_025",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Què és un dialecte segons les definicions sociolingüístiques?",
     "opcions": {
@@ -4605,8 +5218,8 @@ export const preguntes2027 = [
     "explicacio": "Són cadascuna de les modalitats que presenta una llengua en les diverses regions del seu domini."
   },
   {
-    "id": "2027_331",
-    "convocatoria": "2027",
+    "id": "2026_026",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Quins dos aspectes inseparables inclou la normalització?",
     "opcions": {
@@ -4619,8 +5232,8 @@ export const preguntes2027 = [
     "explicacio": "La normalització inclou l'aspecte lingüisticosocial (normativització) i l'aspecte sociopolític."
   },
   {
-    "id": "2027_332",
-    "convocatoria": "2027",
+    "id": "2026_027",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Quan es va aprovar la primera Llei de Normalització Lingüística a Catalunya?",
     "opcions": {
@@ -4633,8 +5246,8 @@ export const preguntes2027 = [
     "explicacio": "A Catalunya, la primera llei de normalització lingüística és de 1983."
   },
   {
-    "id": "2027_333",
-    "convocatoria": "2027",
+    "id": "2026_028",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Amb què es troben relacionats els processos de substitució?",
     "opcions": {
@@ -4647,8 +5260,8 @@ export const preguntes2027 = [
     "explicacio": "Es troben directament relacionats amb processos d'homogeneïtzació estatal o de colonialisme."
   },
   {
-    "id": "2027_334",
-    "convocatoria": "2027",
+    "id": "2026_029",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Quin element es considera necessari per iniciar un procés de substitució?",
     "opcions": {
@@ -4661,8 +5274,8 @@ export const preguntes2027 = [
     "explicacio": "És necessària l'acció del poder polític de l'Estat com a element de pressió damunt la comunitat."
   },
   {
-    "id": "2027_335",
-    "convocatoria": "2027",
+    "id": "2026_030",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "Quina d'aquestes és una manera en què es manifesta la substitució?",
     "opcions": {
@@ -4675,8 +5288,8 @@ export const preguntes2027 = [
     "explicacio": "Es pot manifestar de tres maneres: repressiva, dialectalització i bilingüització."
   },
   {
-    "id": "2027_336",
-    "convocatoria": "2027",
+    "id": "2026_031",
+    "convocatoria": "2026",
     "categoria": "Sociolingüística",
     "enunciat": "A quins nivells de la llengua pot afectar la interferència?",
     "opcions": {
@@ -4689,7 +5302,7 @@ export const preguntes2027 = [
     "explicacio": "La interferència pot afectar els nivells fonològic, morfosintàctic i lèxic."
   },
   {
-    "id": "2027_337",
+    "id": "2027_335",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Per què llengua i societat es condicionen recíprocament?",
@@ -4703,7 +5316,7 @@ export const preguntes2027 = [
     "explicacio": "La sociolingüística estudia les condicions d’existència i d’ús de les llengües i la relació entre llengua i societat."
   },
   {
-    "id": "2027_338",
+    "id": "2027_336",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina afirmació diferencia millor el bilingüisme com a fet d’ús de la llengua?",
@@ -4717,7 +5330,7 @@ export const preguntes2027 = [
     "explicacio": "El bilingüisme és un fenomen d’ús: consisteix en l’ús alternatiu de dues llengües en un individu i, per extensió, en un grup social."
   },
   {
-    "id": "2027_339",
+    "id": "2027_337",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quin terme pot emprar-se quan en una comunitat conviu un nombre indeterminat de llengües?",
@@ -4731,7 +5344,7 @@ export const preguntes2027 = [
     "explicacio": "El terme multilingüisme amplia el de bilingüisme i abraça un nombre indeterminat de llengües en contacte."
   },
   {
-    "id": "2027_340",
+    "id": "2027_338",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina situació descriu millor un conflicte lingüístic?",
@@ -4745,7 +5358,7 @@ export const preguntes2027 = [
     "explicacio": "Hi ha conflicte lingüístic quan dues varietats competeixen i una llengua dominant ocupa àmbits i funcions de la llengua pròpia minoritzada."
   },
   {
-    "id": "2027_341",
+    "id": "2027_339",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina relació s’estableix entre conflicte lingüístic, substitució i normalització?",
@@ -4759,7 +5372,7 @@ export const preguntes2027 = [
     "explicacio": "La noció de conflicte lingüístic està lligada a la substitució de la llengua minoritzada o, en sentit contrari, a la seua normalització lingüística i cultural."
   },
   {
-    "id": "2027_342",
+    "id": "2027_340",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina combinació associa correctament les funcions A i B en una situació de diglòssia?",
@@ -4773,7 +5386,7 @@ export const preguntes2027 = [
     "explicacio": "En la diglòssia, la varietat A s’empra en funcions formals i sovint escrites; la B, en funcions familiars, íntimes o espontànies, generalment orals."
   },
   {
-    "id": "2027_343",
+    "id": "2027_341",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quin dels exemples següents correspon a una situació de diglòssia esmentada en la teoria?",
@@ -4787,7 +5400,7 @@ export const preguntes2027 = [
     "explicacio": "La teoria posa com a exemple la comunitat suïssa alemanya: alemany comú com a varietat A i suís alemany com a varietat B."
   },
   {
-    "id": "2027_344",
+    "id": "2027_342",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quin abast pot tenir el concepte jurídic i sociolingüístic de «llengua pròpia»?",
@@ -4801,7 +5414,7 @@ export const preguntes2027 = [
     "explicacio": "«Llengua pròpia» pot referir-se a un territori, com Catalunya, o a una institució, com una universitat."
   },
   {
-    "id": "2027_345",
+    "id": "2027_343",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Com pot un dialecte arribar a convertir-se en llengua comuna o estàndard?",
@@ -4815,7 +5428,7 @@ export const preguntes2027 = [
     "explicacio": "Un dialecte pot adquirir predomini per factors polítics, culturals i econòmics i esdevenir llengua comuna o estàndard."
   },
   {
-    "id": "2027_346",
+    "id": "2027_344",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina diferència hi ha entre normalització i normativització?",
@@ -4829,7 +5442,21 @@ export const preguntes2027 = [
     "explicacio": "La normalització combina la regulació lingüística amb l’accés a nous àmbits d’ús; la normativització és la codificació gràfica, gramatical, lèxica i de la pronúncia."
   },
   {
-    "id": "2027_347",
+    "id": "2027_345",
+    "convocatoria": "2027",
+    "categoria": "Sociolingüística",
+    "enunciat": "Quins instruments fan visible la normativització d’una llengua?",
+    "opcions": {
+      "A": "Únicament lleis que declaren l’oficialitat.",
+      "B": "Només campanyes publicitàries i mitjans de comunicació.",
+      "C": "Gramàtiques i diccionaris que publiquen les normes."
+    },
+    "resposta": "C",
+    "respostaText": "Gramàtiques i diccionaris que publiquen les normes.",
+    "explicacio": "La normativització implica codificar la llengua i publicar-ne les normes mitjançant gramàtiques, diccionaris i altres obres de referència."
+  },
+  {
+    "id": "2027_346",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quina és la conseqüència final de la substitució lingüística?",
@@ -4843,7 +5470,7 @@ export const preguntes2027 = [
     "explicacio": "La substitució és la solució negativa del conflicte: una llengua socialment dèbil desapareix perquè els seus parlants l’abandonen."
   },
   {
-    "id": "2027_348",
+    "id": "2027_347",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quines són les tres manifestacions de la substitució lingüística indicades en la teoria?",
@@ -4857,7 +5484,7 @@ export const preguntes2027 = [
     "explicacio": "La substitució pot manifestar-se de manera repressiva, mitjançant la dialectalització o a través de la bilingüització, és a dir, un bilingüisme unilateral."
   },
   {
-    "id": "2027_349",
+    "id": "2027_348",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "La interferència lingüística es produeix necessàriament entre dues llengües diferents?",
@@ -4871,7 +5498,7 @@ export const preguntes2027 = [
     "explicacio": "La interferència pot provenir d’una altra llengua, però també de l’influx d’un dialecte o registre sobre un altre dins una mateixa llengua."
   },
   {
-    "id": "2027_350",
+    "id": "2027_349",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Quins trets defineixen millor la varietat estàndard?",
@@ -4885,7 +5512,7 @@ export const preguntes2027 = [
     "explicacio": "L’estàndard és una varietat comuna, legitimada i institucionalitzada com a model de referència, normalment apresa d’acord amb una codificació explícita."
   },
   {
-    "id": "2027_351",
+    "id": "2027_350",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "Abans que es difongués el terme «estàndard» als anys setanta, quina denominació s’emprava habitualment?",
@@ -4899,7 +5526,7 @@ export const preguntes2027 = [
     "explicacio": "Abans de la difusió del terme «estàndard» als anys setanta, era habitual parlar de «llengua literària», també en l’obra de Pompeu Fabra."
   },
   {
-    "id": "2027_352",
+    "id": "2027_351",
     "convocatoria": "2027",
     "categoria": "Sociolingüística",
     "enunciat": "L’estàndard exclou totes les variants o formes dobles?",
@@ -4911,5 +5538,369 @@ export const preguntes2027 = [
     "resposta": "B",
     "respostaText": "No, les llengües solen admetre determinades variants dins l’estàndard.",
     "explicacio": "La varietat estàndard pot admetre determinades variants o formes dobles, sense deixar de funcionar com a model comú."
+  },
+  {
+    "id": "2027_352",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets propis del català occidental?",
+    "opcions": {
+      "A": "Distinció de a/e àtones · distinció de o/u àtones",
+      "B": "Neutralització de a/e àtones en vocal neutra · neutralització de o/u àtones en [u]",
+      "C": "Article salat · primera persona del present sense desinència"
+    },
+    "resposta": "A",
+    "respostaText": "Distinció de a/e àtones · distinció de o/u àtones",
+    "explicacio": "En el bloc occidental es mantenen diferenciades a/e i o/u en posició àtona."
+  },
+  {
+    "id": "2027_353",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets propis del català oriental?",
+    "opcions": {
+      "A": "Incoatius amb -i- (podrix) · plurals amb nasal (hòmens)",
+      "B": "Neutralització de a/e àtones en [ə] · incoatius amb -e- (podreix)",
+      "C": "Primera persona en -e (cante) · iod conservada en caixa [kajʃa]"
+    },
+    "resposta": "B",
+    "respostaText": "Neutralització de a/e àtones en [ə] · incoatius amb -e- (podreix)",
+    "explicacio": "El català oriental neutralitza a/e àtones i presenta incoatius amb -e-, com podreix."
+  },
+  {
+    "id": "2027_354",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina associació bloc–trets és correcta?",
+    "opcions": {
+      "A": "Occidental: caixa [kaʃa] i plural homes · oriental: caixa [kajʃa] i plural hòmens",
+      "B": "Occidental: vocal neutra àtona i mirall · oriental: distinció de a/e i espill",
+      "C": "Occidental: caixa [kajʃa] i plural hòmens · oriental: caixa [kaʃa] i plural homes"
+    },
+    "resposta": "C",
+    "respostaText": "Occidental: caixa [kajʃa] i plural hòmens · oriental: caixa [kaʃa] i plural homes",
+    "explicacio": "L’occidental conserva la iod de caixa i la nasal de hòmens; l’oriental no les conserva."
+  },
+  {
+    "id": "2027_355",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina parella lèxica correspon, per aquest ordre, als blocs occidental i oriental?",
+    "opcions": {
+      "A": "espill i corder / mirall i xai",
+      "B": "mirall i xai / espill i corder",
+      "C": "al·lot i doblers / creïlla i vesprada"
+    },
+    "resposta": "A",
+    "respostaText": "espill i corder / mirall i xai",
+    "explicacio": "Espill i corder són occidentals; mirall i xai són orientals."
+  },
+  {
+    "id": "2027_356",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Un parlar fa cante i manté la distinció entre o i u àtones. A quin bloc pertany?",
+    "opcions": {
+      "A": "Al bloc oriental, perquè cante és una forma central",
+      "B": "Al bloc occidental, perquè presenta dos trets característics d’aquest bloc",
+      "C": "Al bloc oriental, perquè tots els parlars orientals distingeixen o i u àtones"
+    },
+    "resposta": "B",
+    "respostaText": "Al bloc occidental, perquè presenta dos trets característics d’aquest bloc",
+    "explicacio": "La primera persona en -e i la distinció o/u àtones són trets occidentals."
+  },
+  {
+    "id": "2027_357",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció conté dos trets característics del balear?",
+    "opcions": {
+      "A": "Article lo, la · reducció de dr a r",
+      "B": "Primera persona en -e · demostratius este, eixe",
+      "C": "Vocal neutra tònica · article salat"
+    },
+    "resposta": "C",
+    "respostaText": "Vocal neutra tònica · article salat",
+    "explicacio": "El balear conserva la vocal neutra en posició tònica i usa l’article salat es, sa, es, ses."
+  },
+  {
+    "id": "2027_358",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina parella d’exemples correspon a dos fenòmens propis del balear?",
+    "opcions": {
+      "A": "aigo (aigua) · famili (família)",
+      "B": "mocaor (mocador) · antendre (entendre)",
+      "C": "aulives (olives) · ginoll (genoll)"
+    },
+    "resposta": "A",
+    "respostaText": "aigo (aigua) · famili (família)",
+    "explicacio": "Aigo mostra la reducció de -gua a -go; famili, la pèrdua de la -a final de -ia."
+  },
+  {
+    "id": "2027_359",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dues formes verbals pròpies del balear?",
+    "opcions": {
+      "A": "jo cante · jo aní",
+      "B": "jo cant · noltros cantam",
+      "C": "jo canti · jo cantavi"
+    },
+    "resposta": "B",
+    "respostaText": "jo cant · noltros cantam",
+    "explicacio": "El balear presenta primera persona sense desinència, jo cant, i primera persona plural en -am, cantam."
+  },
+  {
+    "id": "2027_360",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció conté dos usos pronominals propis del balear?",
+    "opcions": {
+      "A": "li la donaré · li’l portaré",
+      "B": "te veure · passis pas",
+      "C": "dur-hó · mos n’anam"
+    },
+    "resposta": "C",
+    "respostaText": "dur-hó · mos n’anam",
+    "explicacio": "En balear els pronoms febles poden ser tònics, dur-hó, i s’usen formes plenes com mos."
+  },
+  {
+    "id": "2027_361",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets fonètics del balear?",
+    "opcions": {
+      "A": "Distinció de /b/ i /v/ · iodització històrica",
+      "B": "Conversió de r en l · pèrdua de palatalització final",
+      "C": "Tancament de o en u · reducció de -ix final a -i"
+    },
+    "resposta": "A",
+    "respostaText": "Distinció de /b/ i /v/ · iodització històrica",
+    "explicacio": "El balear distingeix /b/ i /v/ i conserva casos de iodització històrica."
+  },
+  {
+    "id": "2027_362",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina sèrie conté dues formes de la flexió verbal balear?",
+    "opcions": {
+      "A": "jo pense · vosaltres penseu",
+      "B": "jo pens · voltros cantau",
+      "C": "jo pensu · nosaltres cantem"
+    },
+    "resposta": "B",
+    "respostaText": "jo pens · voltros cantau",
+    "explicacio": "Són balears la primera persona sense desinència, jo pens, i la segona persona plural en -au, cantau."
+  },
+  {
+    "id": "2027_363",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos elements de lèxic balear?",
+    "opcions": {
+      "A": "mandra · sorra",
+      "B": "creïlla · vesprada",
+      "C": "al·lot · doblers"
+    },
+    "resposta": "C",
+    "respostaText": "al·lot · doblers",
+    "explicacio": "Al·lot i doblers són mots característics del balear."
+  },
+  {
+    "id": "2027_364",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets propis del català central?",
+    "opcions": {
+      "A": "Primera persona pronunciada [u], cantu · alternança en/el davant noms de persona",
+      "B": "Primera persona sense desinència, cant · article salat",
+      "C": "Primera persona en -e, cante · demostratius este/eixe"
+    },
+    "resposta": "A",
+    "respostaText": "Primera persona pronunciada [u], cantu · alternança en/el davant noms de persona",
+    "explicacio": "El central fa habitualment cantu i alterna en Joan/el Joan."
+  },
+  {
+    "id": "2027_365",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina parella d’exemples és pròpia del català central, especialment del barceloní?",
+    "opcions": {
+      "A": "llengo · aigo",
+      "B": "aiga · paraiga",
+      "C": "cullerà · mocaor"
+    },
+    "resposta": "B",
+    "respostaText": "aiga · paraiga",
+    "explicacio": "Aiga i paraiga són pronúncies documentades en el català central, especialment en el barceloní."
+  },
+  {
+    "id": "2027_366",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets del català central?",
+    "opcions": {
+      "A": "Article salat · vocal neutra tònica",
+      "B": "Negació amb pas · primera persona en -i",
+      "C": "Iodització en paia/ceia · plurals sense -ns, com homes"
+    },
+    "resposta": "C",
+    "respostaText": "Iodització en paia/ceia · plurals sense -ns, com homes",
+    "explicacio": "El central presenta iodització en determinades àrees i plurals com homes, sense la nasal antiga."
+  },
+  {
+    "id": "2027_367",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina parella lèxica correspon al català central?",
+    "opcions": {
+      "A": "mandra · sorra",
+      "B": "bajoca · mançana",
+      "C": "assai · fatxa"
+    },
+    "resposta": "A",
+    "respostaText": "mandra · sorra",
+    "explicacio": "Mandra i sorra són formes característiques del lèxic central."
+  },
+  {
+    "id": "2027_368",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets associats al parlar barceloní?",
+    "opcions": {
+      "A": "Pèrdua de la d intervocàlica · ús de este/eixe",
+      "B": "Tendència a l’apitxament · mots col·loquials com clapar o guipar",
+      "C": "Negació amb pas · interferència intensa del francès"
+    },
+    "resposta": "B",
+    "respostaText": "Tendència a l’apitxament · mots col·loquials com clapar o guipar",
+    "explicacio": "El barceloní presenta tendència a l’apitxament i ha incorporat mots d’argot com clapar o guipar."
+  },
+  {
+    "id": "2027_369",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets fonètics propis del valencià?",
+    "opcions": {
+      "A": "Tancament de e en i · o inicial convertida en au",
+      "B": "Conversió de r en l · reducció de dr a r",
+      "C": "e àtona inicial pronunciada a · pèrdua de d intervocàlica"
+    },
+    "resposta": "C",
+    "respostaText": "e àtona inicial pronunciada a · pèrdua de d intervocàlica",
+    "explicacio": "Són valencianes formes com antendre i mocaor, per e inicial pronunciada a i pèrdua de d intervocàlica."
+  },
+  {
+    "id": "2027_370",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina parella morfològica és pròpia del valencià?",
+    "opcions": {
+      "A": "Possessius meua/meues · demostratius este/eixe",
+      "B": "Article salat · formes plenes me/mos",
+      "C": "Alternança en/el · primera persona en [u]"
+    },
+    "resposta": "A",
+    "respostaText": "Possessius meua/meues · demostratius este/eixe",
+    "explicacio": "El valencià usa possessius com meua i demostratius com este i eixe."
+  },
+  {
+    "id": "2027_371",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dues formes verbals valencianes?",
+    "opcions": {
+      "A": "jo cant · noltros cantam",
+      "B": "jo cante · jo aní",
+      "C": "jo canti · jo cantavi"
+    },
+    "resposta": "B",
+    "respostaText": "jo cante · jo aní",
+    "explicacio": "La primera persona en -e i el passat simple jo aní són característics del valencià."
+  },
+  {
+    "id": "2027_372",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció conté dos infinitius característics del valencià?",
+    "opcions": {
+      "A": "esser · sebre",
+      "B": "oir · cercar",
+      "C": "traure · nàixer"
+    },
+    "resposta": "C",
+    "respostaText": "traure · nàixer",
+    "explicacio": "Traure i nàixer són infinitius característics del valencià."
+  },
+  {
+    "id": "2027_373",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets sintàctics o pronominals valencians?",
+    "opcions": {
+      "A": "Ús de en amb valor de amb · combinacions com li’l portaré",
+      "B": "Pronoms proclítics com te veure · negació amb pas",
+      "C": "Formes plenes mos/vos · pronoms tònics com dur-hó"
+    },
+    "resposta": "A",
+    "respostaText": "Ús de en amb valor de amb · combinacions com li’l portaré",
+    "explicacio": "En valencià es documenta en amb valor de amb i combinacions pronominals com li’l portaré."
+  },
+  {
+    "id": "2027_374",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina parella pertany al lèxic valencià?",
+    "opcions": {
+      "A": "mandra · escletxa",
+      "B": "creïlla · vesprada",
+      "C": "doblers · al·lot"
+    },
+    "resposta": "B",
+    "respostaText": "creïlla · vesprada",
+    "explicacio": "Creïlla i vesprada són formes pròpies del valencià."
+  },
+  {
+    "id": "2027_375",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets del valencià apitxat?",
+    "opcions": {
+      "A": "Vocal neutra tònica · article salat",
+      "B": "Conversió de r en l · influència italiana",
+      "C": "Ensordiment i africació · formes com viatxe i txermana"
+    },
+    "resposta": "C",
+    "respostaText": "Ensordiment i africació · formes com viatxe i txermana",
+    "explicacio": "El valencià apitxat presenta ensordiment i africació, visibles en formes com viatxe i txermana."
+  },
+  {
+    "id": "2027_376",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina opció combina dos trets del rossellonès?",
+    "opcions": {
+      "A": "Article salat · primera persona sense desinència",
+      "B": "Negació amb pas · primera persona del present en -i",
+      "C": "Demostratius este/eixe · passat simple jo aní"
+    },
+    "resposta": "B",
+    "respostaText": "Negació amb pas · primera persona del present en -i",
+    "explicacio": "El rossellonès usa negacions amb pas i formes de primera persona com jo canti."
+  },
+  {
+    "id": "2027_377",
+    "convocatoria": "2027",
+    "categoria": "Dialectologia",
+    "enunciat": "Quina associació dialecte–dos trets és correcta?",
+    "opcions": {
+      "A": "Nord-occidental: article lo/los i formes com que tu cantos",
+      "B": "Rossellonès: demostratius este/eixe i pèrdua de d en mocaor",
+      "C": "Alguerès: article salat i formes noltros cantam"
+    },
+    "resposta": "A",
+    "respostaText": "Nord-occidental: article lo/los i formes com que tu cantos",
+    "explicacio": "L’article lo/los i subjuntius com que tu cantos són trets nord-occidentals."
   }
 ];
